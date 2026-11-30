@@ -1,0 +1,105 @@
+{
+  "id": "05-vacation-6pct-short",
+  "layout": "dense-grid",
+  "description": "7 completed years so 6% applies; stub pays 4%.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 7
+    },
+    "payPeriod": {
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "payDate": "2026-11-20",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 21
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1680,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 67.2
+    },
+    "gross": 1747.2,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 95.95
+      },
+      {
+        "label": "EI",
+        "amount": 28.48
+      },
+      {
+        "label": "Income Tax",
+        "amount": 192
+      }
+    ],
+    "net": 1430.77,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "short",
+        "difference": 33.6
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 33.6
+  },
+  "working": ">=5 completed years -> 6%. Wages 1680.00. Required 6% x 1680 = 100.80. Shown 67.20 (4%). Short 33.60."
+}

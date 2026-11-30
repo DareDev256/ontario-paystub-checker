@@ -1,0 +1,18 @@
+{
+  "name": "ontario-paystub-checker-mcp",
+  "version": "0.1.0",
+  "description": "MCP server: check an Ontario paystub against the Employment Standards Act with tested rules, sections cited, and refusals instead of guesses.",
+  "type": "module",
+  "bin": { "ontario-paystub-checker-mcp": "dist/server.js" },
+  "main": "dist/server.js",
+  "files": ["dist", "README.md", "LICENSE"],
+  "mcpName": "io.github.DareDev256/ontario-paystub-checker",
+  "scripts": { "build": "esbuild src/server.ts --bundle --platform=node --format=esm --target=node18 --outfile=dist/server.js --banner:js='#!/usr/bin/env node' --external:@modelcontextprotocol/sdk --external:zod" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2", "zod": "4.6.7" },
+  "devDependencies": { "esbuild": "0.28.2" },
+  "license": "MIT",
+  "homepage": "https://ontariopaystubchecker.ca",
+  "repository": { "type": "git", "url": "git+https://github.com/DareDev256/ontario-paystub-checker.git", "directory": "packages/mcp" },
+  "keywords": ["mcp", "mcp-server", "ontario", "employment-standards", "paystub", "minimum-wage", "overtime", "public-holiday-pay", "vacation-pay"],
+  "engines": { "node": ">=18" }
+}

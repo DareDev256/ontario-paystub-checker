@@ -1,0 +1,105 @@
+{
+  "id": "03-averaged-46-42",
+  "layout": "modern-card",
+  "description": "Weeks of 46 and 42 h at $22; employer averaged to 44 and paid all 88 h straight. ESA overtime is weekly; averaging needs a written agreement.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 3
+    },
+    "payPeriod": {
+      "start": "2026-10-19",
+      "end": "2026-11-01",
+      "payDate": "2026-11-06",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 22
+    },
+    "hours": {
+      "regular": 88,
+      "overtime": 0,
+      "weekly": [
+        46,
+        42
+      ]
+    },
+    "earnings": {
+      "regular": 1936,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 77.44
+    },
+    "gross": 2013.44,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 111.79
+      },
+      {
+        "label": "EI",
+        "amount": 32.82
+      },
+      {
+        "label": "Income Tax",
+        "amount": 221
+      }
+    ],
+    "net": 1647.83,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "short",
+        "difference": 66
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 66
+  },
+  "working": "No averaging agreement. Week 1: 46-44 = 2 OT h. Week 2: 42 < 44 -> 0 (week 2 slack cannot offset week 1). Required = 2 x 22.00 x 1.5 = 66.00; shown 0.00; short 66.00. Min wage 1936/88 = 22.00 ok. Vacation 4% x 1936.00 = 77.44 ok."
+}

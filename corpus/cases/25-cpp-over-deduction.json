@@ -1,0 +1,104 @@
+{
+  "id": "25-cpp-over-deduction",
+  "layout": "classic-table",
+  "description": "Gross 1996.80; stub takes $138.50 CPP, expected about $110.81.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-10-19",
+      "end": "2026-11-01",
+      "payDate": "2026-11-06",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 24
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1920,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 76.8
+    },
+    "gross": 1996.8,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 138.5
+      },
+      {
+        "label": "EI",
+        "amount": 32.55
+      },
+      {
+        "label": "Income Tax",
+        "amount": 280
+      }
+    ],
+    "net": 1545.75,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "flag"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "Gross 1920+76.80 = 1996.80. CPP expected (1996.80 - 3500/26)x5.95% = (1996.80-134.62)x0.0595 = 110.81. Shown 138.50. Excess 27.69 > max($1, 2%) -> flag. EI 1996.80 x 1.63% = 32.55 shown 32.55 ok."
+}

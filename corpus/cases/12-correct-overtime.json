@@ -1,0 +1,104 @@
+{
+  "id": "12-correct-overtime",
+  "layout": "scanned",
+  "description": "Weeks 48 and 40 at $25; OT paid correctly.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 3
+    },
+    "payPeriod": {
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "payDate": "2026-11-20",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 25
+    },
+    "hours": {
+      "regular": 84,
+      "overtime": 4,
+      "weekly": [
+        48,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 2100,
+      "overtime": 150,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 90
+    },
+    "gross": 2340,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 131.22
+      },
+      {
+        "label": "EI",
+        "amount": 38.14
+      },
+      {
+        "label": "Income Tax",
+        "amount": 257
+      }
+    ],
+    "net": 1913.64,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "Week 1 OT 4 h x 25 x 1.5 = 150.00 shown 150.00 ok. Regular 84 x 25 = 2100. Vacation 4% x (2100+150)=90.00 ok."
+}

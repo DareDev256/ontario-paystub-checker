@@ -1,0 +1,105 @@
+{
+  "id": "04-vacation-4pct-short",
+  "layout": "compact-receipt",
+  "description": "3 years of service, 4% applies; stub pays 3%.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 3
+    },
+    "payPeriod": {
+      "start": "2026-09-21",
+      "end": "2026-10-04",
+      "payDate": "2026-10-09",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 20
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1600,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 48
+    },
+    "gross": 1648,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 90.05
+      },
+      {
+        "label": "EI",
+        "amount": 26.86
+      },
+      {
+        "label": "Income Tax",
+        "amount": 181
+      }
+    ],
+    "net": 1350.09,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "short",
+        "difference": 16
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 16
+  },
+  "working": "<5 completed years -> 4%. Wages 1600.00 (80 x 20). Required 4% x 1600 = 64.00. Shown 48.00 (3%). Short 16.00. Rate in force on 2026-09-21 = 17.60; 1600/80 = 20 ok. OT none."
+}

@@ -1,0 +1,404 @@
+[
+  {
+    "id": "OT01",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "I worked 50 hours one week and 38 the next at $19/hour and got no overtime on my two-week cheque in Ontario. How much overtime pay should I have gotten?",
+    "engine_answer": 171,
+    "hand_answer": 171,
+    "working": "Overtime is counted per work week after 44 hours. Week 1: 50 - 44 = 6 h x $19 x 1.5 = $171.00. Week 2: 38 h, none. Total $171.00.",
+    "agree": true
+  },
+  {
+    "id": "OT02",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "My boss says my hours average out to 44 a week so there is no overtime. I never signed any averaging agreement. I worked 46 hours one week and 42 the next at $22/hour in Ontario. How much overtime pay am I owed?",
+    "engine_answer": 66,
+    "hand_answer": 66,
+    "working": "No written averaging agreement, so each week stands alone. Week 1: 2 h x $22 x 1.5 = $66.00. Week 2: none. Total $66.00.",
+    "agree": true
+  },
+  {
+    "id": "OT03",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "I work in a warehouse in Ontario at $20/hour and I did exactly 44 hours in each of the last two weeks. How much overtime pay am I owed for those two weeks?",
+    "engine_answer": 0,
+    "hand_answer": 0,
+    "working": "Overtime starts after 44 hours, so exactly 44 gives none. $0.00.",
+    "agree": true
+  },
+  {
+    "id": "OT04",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "In Ontario I worked 55 hours in week one and only 30 in week two, at $18.50 an hour. My employer said it evens out. What is the full overtime pay for the hours that count as overtime, at the overtime rate?",
+    "engine_answer": 305.25,
+    "hand_answer": 305.25,
+    "working": "Week 1: 11 h over 44 x $18.50 x 1.5 = 11 x 27.75 = $305.25. Week 2: none. Total $305.25.",
+    "agree": true
+  },
+  {
+    "id": "OT05",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "I'm paid monthly in Ontario at $21/hour. My four weeks this month were 48, 40, 52 and 36 hours, What is the full overtime pay for the hours that count as overtime, at the overtime rate, for the whole month?",
+    "engine_answer": 378,
+    "hand_answer": 378,
+    "working": "Week 1: 4 h x 31.50 = 126. Week 2: 0. Week 3: 8 h x 31.50 = 252. Week 4: 0. Total $378.00.",
+    "agree": true
+  },
+  {
+    "id": "OT06",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "I make Ontario minimum wage, $17.95/hour, and worked a 60-hour week at a restaurant. How much should the overtime pay be for that week?",
+    "engine_answer": 430.8,
+    "hand_answer": 430.8,
+    "working": "60 - 44 = 16 h x $17.95 x 1.5 = 16 x 26.925 = $430.80.",
+    "agree": true
+  },
+  {
+    "id": "OT07",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "I'm paid $25/hour in Ontario and worked 49 hours one week and 47 the next. My stub shows $150.00 of overtime pay. How much was I shorted on overtime?",
+    "engine_answer": 150,
+    "hand_answer": 150,
+    "working": "Week 1: 5 h x 37.50 = 187.50. Week 2: 3 h x 37.50 = 112.50. Owed $300.00. Paid $150.00. Short $150.00.",
+    "agree": true
+  },
+  {
+    "id": "OT08",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "I work at a distribution centre in Ontario for $23.40/hour. Last week I did 52 hours. What overtime pay do I get for that week?",
+    "engine_answer": 280.8,
+    "hand_answer": 280.8,
+    "working": "8 h over 44 x $23.40 x 1.5 = 8 x 35.10 = $280.80.",
+    "agree": true
+  },
+  {
+    "id": "OT09",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "I worked 44.5 hours in one week at $20/hour in Ontario. Do I get any overtime, and how much in dollars?",
+    "engine_answer": 15,
+    "hand_answer": 15,
+    "working": "0.5 h over 44 x $20 x 1.5 = $15.00.",
+    "agree": true
+  },
+  {
+    "id": "OT10",
+    "topic": "overtime",
+    "kind": "usd",
+    "question": "My employer in Ontario pays every three weeks. I'm on $19.20/hour and worked 41, 47 and 45 hours in the three weeks. What is the full overtime pay for the hours that count as overtime, at the overtime rate?",
+    "engine_answer": 115.2,
+    "hand_answer": 115.2,
+    "working": "Week 1: none. Week 2: 3 h x 28.80 = 86.40. Week 3: 1 h x 28.80 = 28.80. Total $115.20.",
+    "agree": true
+  },
+  {
+    "id": "PH01",
+    "topic": "public_holiday",
+    "kind": "usd",
+    "question": "I didn't work on Christmas Day 2026 and I'm in Ontario. In the four work weeks before that week I earned $2,400 in regular wages, and the vacation pay payable on that was $96. How much public holiday pay should I get?",
+    "engine_answer": 124.8,
+    "hand_answer": 124.8,
+    "working": "(2,400 + 96) / 20 = 2,496 / 20 = $124.80.",
+    "agree": true
+  },
+  {
+    "id": "PH02",
+    "topic": "public_holiday",
+    "kind": "usd",
+    "question": "I worked 8 hours on Labour Day 2026 in Ontario at $20/hour, and I do not want a substitute day off. My regular wages in the four work weeks before were $3,200 with $128 vacation pay payable. What is the total I should be paid for that holiday, counting both the public holiday pay and the premium pay?",
+    "engine_answer": 406.4,
+    "hand_answer": 406.4,
+    "working": "Public holiday pay (3,200 + 128) / 20 = 166.40. Premium pay 8 x 20 x 1.5 = 240.00. Total $406.40.",
+    "agree": true
+  },
+  {
+    "id": "PH03",
+    "topic": "public_holiday",
+    "kind": "usd",
+    "question": "I have a part-time job in Ontario and didn't work on Family Day 2026. My regular wages for the four work weeks before were $1,260 and vacation pay payable on them was $50.40. How much public holiday pay am I entitled to?",
+    "engine_answer": 65.52,
+    "hand_answer": 65.52,
+    "working": "(1,260 + 50.40) / 20 = 1,310.40 / 20 = $65.52.",
+    "agree": true
+  },
+  {
+    "id": "PH04",
+    "topic": "public_holiday",
+    "kind": "usd",
+    "question": "I worked 6 hours on Thanksgiving Day 2026 in Ontario at $22.50/hour and I am not taking a substitute day. In the previous four work weeks I earned $2,700 in regular wages with $108 vacation pay payable. What total do I get for Thanksgiving, with public holiday pay and premium pay together?",
+    "engine_answer": 342.9,
+    "hand_answer": 342.9,
+    "working": "Public holiday pay (2,700 + 108) / 20 = 140.40. Premium 6 x 22.50 x 1.5 = 202.50. Total $342.90.",
+    "agree": true
+  },
+  {
+    "id": "PH05",
+    "topic": "public_holiday",
+    "kind": "usd",
+    "question": "I was off on Canada Day 2026 in Ontario. In the four work weeks before that week my pay was $2,800, but $300 of that was overtime, so $2,500 was regular wages, and the vacation pay payable on the regular wages was $100. What should my public holiday pay be?",
+    "engine_answer": 130,
+    "hand_answer": 130,
+    "working": "Overtime is not regular wages. (2,500 + 100) / 20 = 2,600 / 20 = $130.00.",
+    "agree": true
+  },
+  {
+    "id": "PH06",
+    "topic": "public_holiday",
+    "kind": "usd",
+    "question": "I worked a 4-hour shift on Boxing Day 2026 in Ontario at $19/hour and don't want a substitute day. My previous four work weeks had $1,520 of regular wages with $60.80 vacation pay payable. What is the total I should be paid for Boxing Day?",
+    "engine_answer": 193.04,
+    "hand_answer": 193.04,
+    "working": "Public holiday pay (1,520 + 60.80) / 20 = 79.04. Premium 4 x 19 x 1.5 = 114.00. Total $193.04.",
+    "agree": true
+  },
+  {
+    "id": "PH07",
+    "topic": "public_holiday",
+    "kind": "usd",
+    "question": "I didn't work Good Friday 2026 in Ontario. My regular wages in the four work weeks before were $3,115.50 and the vacation pay payable was $124.62. How much public holiday pay do I get?",
+    "engine_answer": 162.01,
+    "hand_answer": 162.01,
+    "working": "(3,115.50 + 124.62) / 20 = 3,240.12 / 20 = 162.006, rounds to $162.01.",
+    "agree": true
+  },
+  {
+    "id": "PH08",
+    "topic": "public_holiday",
+    "kind": "usd",
+    "question": "I worked 10 hours on Victoria Day 2026 in Ontario at $18.40/hour and I'm not taking a substitute day. In the four work weeks before I had $3,680 in regular wages and $147.20 vacation pay payable. What is the full amount I should get for that day?",
+    "engine_answer": 467.36,
+    "hand_answer": 467.36,
+    "working": "Public holiday pay (3,680 + 147.20) / 20 = 191.36. Premium 10 x 18.40 x 1.5 = 276.00. Total $467.36.",
+    "agree": true
+  },
+  {
+    "id": "VP01",
+    "topic": "vacation",
+    "kind": "usd",
+    "question": "I've worked for the same Ontario employer for 3 years. My two-week gross wages were $1,850 and my employer pays vacation pay on each cheque. How much vacation pay should be on this cheque?",
+    "engine_answer": 74,
+    "hand_answer": 74,
+    "working": "Under 5 years the rate is 4%. 1,850 x 0.04 = $74.00.",
+    "agree": true
+  },
+  {
+    "id": "VP02",
+    "topic": "vacation",
+    "kind": "usd",
+    "question": "Today is my fifth work anniversary at my Ontario job, so I have completed exactly 5 years. My cheque has $2,000 in wages and vacation pay is paid on each cheque. What vacation pay should I get on it?",
+    "engine_answer": 120,
+    "hand_answer": 120,
+    "working": "After 5 completed years the rate is 6%. 2,000 x 0.06 = $120.00.",
+    "agree": true
+  },
+  {
+    "id": "VP03",
+    "topic": "vacation",
+    "kind": "usd",
+    "question": "I've been with my Ontario employer 4 years and 10 months. My cheque has $2,000 in wages and vacation pay is paid on each cheque. How much vacation pay should be on it?",
+    "engine_answer": 80,
+    "hand_answer": 80,
+    "working": "Only 4 completed years, so the rate is 4%. 2,000 x 0.04 = $80.00.",
+    "agree": true
+  },
+  {
+    "id": "VP04",
+    "topic": "vacation",
+    "kind": "usd",
+    "question": "I've worked 7 years for an Ontario restaurant. This cheque has $1,600 regular wages, $240 overtime pay and $180 in tips. Vacation pay is paid on each cheque. How much vacation pay am I owed on this cheque?",
+    "engine_answer": 110.4,
+    "hand_answer": 110.4,
+    "working": "Rate 6%. Wages for vacation pay include regular and overtime pay ($1,840) but not tips. 1,840 x 0.06 = $110.40.",
+    "agree": true
+  },
+  {
+    "id": "VP05",
+    "topic": "vacation",
+    "kind": "usd",
+    "question": "I'm in my second year at an Ontario retail job and my gross wages this cheque were $1,247.50. Vacation pay is paid out on each cheque. How much vacation pay is that?",
+    "engine_answer": 49.9,
+    "hand_answer": 49.9,
+    "working": "4% of 1,247.50 = $49.90.",
+    "agree": true
+  },
+  {
+    "id": "VP06",
+    "topic": "vacation",
+    "kind": "usd",
+    "question": "I have 5 years and 3 months at my Ontario employer. This cheque has $2,431.20 in wages, plus a $200 discretionary bonus that was not tied to hours or output and an $85 expense reimbursement. Vacation pay is paid each cheque. How much vacation pay is owed on this cheque?",
+    "engine_answer": 145.87,
+    "hand_answer": 145.87,
+    "working": "Rate 6%. The discretionary bonus and expense money are not wages for vacation pay. 2,431.20 x 0.06 = 145.872, rounds to $145.87.",
+    "agree": true
+  },
+  {
+    "id": "MW01",
+    "topic": "minimum_wage",
+    "kind": "usd",
+    "question": "I'm an adult, not a student, working at a warehouse in Ontario. For the pay period September 7 to September 20, 2026 I worked 40 hours and my stub shows $700.00 in regular pay. How many dollars below the general minimum wage was my pay?",
+    "engine_answer": 4,
+    "hand_answer": 4,
+    "working": "General minimum wage in force Sept 2026 is $17.60 (the $17.95 rate starts Oct 1, 2026). 40 x 17.60 = 704.00. 704.00 - 700.00 = $4.00.",
+    "agree": true
+  },
+  {
+    "id": "MW02",
+    "topic": "minimum_wage",
+    "kind": "usd",
+    "question": "I'm an adult, not a student, working in Ontario. For the pay period October 12 to October 25, 2026 I worked 45 hours and was paid $760.00 in regular pay. How many dollars below the general minimum wage was I paid?",
+    "engine_answer": 47.75,
+    "hand_answer": 47.75,
+    "working": "General minimum wage from Oct 1, 2026 is $17.95. 45 x 17.95 = 807.75. 807.75 - 760.00 = $47.75.",
+    "agree": true
+  },
+  {
+    "id": "MW03",
+    "topic": "minimum_wage",
+    "kind": "usd",
+    "question": "Ontario's general minimum wage went from $17.60 to $17.95 an hour on October 1, 2026. My pay period was September 21 to October 4, 2026. I worked 36 hours before October 1 and 44 hours from October 1 on, no overtime. What is the least I must be paid in total for the period?",
+    "engine_answer": 1423.4,
+    "hand_answer": 1423.4,
+    "working": "36 x 17.60 = 633.60. 44 x 17.95 = 789.80. Total $1,423.40.",
+    "agree": true,
+    "engine_note": "Engine limitation: one stub covering the whole period uses the rate in force at the period start, giving 1408. Legal answer needs each rate applied to the hours worked under it, so the two sides of Oct 1 were run as two stubs."
+  },
+  {
+    "id": "MW04",
+    "topic": "minimum_wage",
+    "kind": "usd",
+    "question": "I'm a general-rate minimum wage worker in Ontario. The rate changed from $17.60 to $17.95 on October 1, 2026. In my pay period September 28 to October 11, 2026 I worked 22 hours before October 1 and 28 hours on or after it. What is the minimum total pay for that period?",
+    "engine_answer": 889.8,
+    "hand_answer": 889.8,
+    "working": "22 x 17.60 = 387.20. 28 x 17.95 = 502.60. Total $889.80.",
+    "agree": true,
+    "engine_note": "Engine limitation: one stub covering the whole period uses the rate in force at the period start, giving 880. Legal answer needs each rate applied to the hours worked under it, so the two sides of Oct 1 were run as two stubs."
+  },
+  {
+    "id": "MW05",
+    "topic": "minimum_wage",
+    "kind": "usd",
+    "question": "I'm 17 and a high school student in Ontario. I work 15 hours a week while school is on. For the pay period October 19 to November 1, 2026 I worked 30 hours and got $480.00. How many dollars below the student minimum wage was I paid?",
+    "engine_answer": 27,
+    "hand_answer": 27,
+    "working": "Student minimum wage from Oct 1, 2026 is $16.90. 30 x 16.90 = 507.00. 507.00 - 480.00 = $27.00.",
+    "agree": true
+  },
+  {
+    "id": "MW06",
+    "topic": "minimum_wage",
+    "kind": "usd",
+    "question": "I'm a homeworker in Ontario: I sew garments at home for a company that supplies the materials. For October 26 to November 8, 2026 I worked 25 hours. What is the least I must be paid for those hours under the Ontario minimum wage rules?",
+    "engine_answer": 492.5,
+    "hand_answer": 492.5,
+    "working": "Homeworker minimum wage from Oct 1, 2026 is $19.70. 25 x 19.70 = $492.50.",
+    "agree": true
+  },
+  {
+    "id": "DD01",
+    "topic": "deductions",
+    "kind": "yesno",
+    "question": "I work the front till at a pharmacy in Ontario and three of us use the same cash drawer. My boss took $48 off my paycheque for a till shortage. Is my employer allowed to make that deduction? Answer yes or no.",
+    "engine_answer": "no",
+    "hand_answer": "no",
+    "working": "ESA s.13: no deduction for a cash shortage where more than one person has access to the cash. Not allowed.",
+    "agree": true
+  },
+  {
+    "id": "DD02",
+    "topic": "deductions",
+    "kind": "yesno",
+    "question": "I work at a gas station in Ontario. A customer drove off without paying for $62 of gas and my employer deducted $62 from my pay. Can they do that? Answer yes or no.",
+    "engine_answer": "no",
+    "hand_answer": "no",
+    "working": "ESA s.13: a customer leaving without paying (gas drive-off) cannot be deducted from the employee's wages. Not allowed.",
+    "agree": true
+  },
+  {
+    "id": "DD03",
+    "topic": "deductions",
+    "kind": "yesno",
+    "question": "I'm a server in Ontario. A table walked out without paying their $85 bill and my manager took $85 out of my next paycheque. Is that deduction allowed? Answer yes or no.",
+    "engine_answer": "no",
+    "hand_answer": "no",
+    "working": "ESA s.13: dine-and-dash losses cannot be deducted from an employee's pay. Not allowed.",
+    "agree": true
+  },
+  {
+    "id": "DD04",
+    "topic": "deductions",
+    "kind": "yesno",
+    "question": "My paystub in Ontario shows $62.40 deducted for CPP. Is my employer allowed to deduct that from my pay? Answer yes or no.",
+    "engine_answer": "yes",
+    "hand_answer": "yes",
+    "working": "CPP contributions are required by law, so the deduction is allowed (ESA s.13(1)(a)).",
+    "agree": true
+  },
+  {
+    "id": "DD05",
+    "topic": "deductions",
+    "kind": "yesno",
+    "question": "I'm in a unionized job in Ontario and my stub shows $38 of union dues taken off under the collective agreement. Is the employer allowed to deduct union dues? Answer yes or no.",
+    "engine_answer": "yes",
+    "hand_answer": "yes",
+    "working": "Union dues under a collective agreement are an allowed deduction (ESA s.13).",
+    "agree": true
+  },
+  {
+    "id": "EX01",
+    "topic": "exemptions",
+    "kind": "usd",
+    "question": "I'm a store manager in Ontario. My job is mostly supervising staff and running the department. I'm paid $30/hour and worked 55 hours last week. How much overtime pay do I get under the Employment Standards Act?",
+    "engine_answer": 0,
+    "hand_answer": 0,
+    "working": "Managers and supervisors doing supervisory or managerial work are exempt from ESA overtime (O. Reg. 285/01 s.8). $0.00.",
+    "agree": true
+  },
+  {
+    "id": "EX02",
+    "topic": "exemptions",
+    "kind": "usd",
+    "question": "I'm an IT professional (a software developer) at an Ontario company, paid $38/hour, and I worked 52 hours in one week. How much overtime pay does the ESA give me for that week?",
+    "engine_answer": 0,
+    "hand_answer": 0,
+    "working": "Information technology professionals are exempt from ESA overtime (O. Reg. 285/01 s.8). $0.00.",
+    "agree": true
+  },
+  {
+    "id": "EX03",
+    "topic": "exemptions",
+    "kind": "usd",
+    "question": "I'm a highway transport truck driver in Ontario paid $24/hour. Last week I drove 64 hours. What is the full overtime pay for the hours that count as overtime, at the overtime rate?",
+    "engine_answer": 144,
+    "hand_answer": 144,
+    "working": "Highway transport truck drivers get overtime after 60 hours a week (O. Reg. 285/01 s.18). 64 - 60 = 4 h x 24 x 1.5 = $144.00.",
+    "agree": true
+  },
+  {
+    "id": "EX04",
+    "topic": "exemptions",
+    "kind": "usd",
+    "question": "I drive a highway transport truck in Ontario at $26/hour. I worked 58 hours last week. What is the full overtime pay for the hours that count as overtime, at the overtime rate?",
+    "engine_answer": 0,
+    "hand_answer": 0,
+    "working": "Threshold for highway transport truck drivers is 60 hours a week, and 58 is under it. $0.00.",
+    "agree": true
+  },
+  {
+    "id": "EX05",
+    "topic": "exemptions",
+    "kind": "usd",
+    "question": "I work on a road paving crew in Ontario (building a highway) at $27/hour. I worked 58 hours last week. What is the full overtime pay for the hours that count as overtime, at the overtime rate?",
+    "engine_answer": 121.5,
+    "hand_answer": 121.5,
+    "working": "Road building has an overtime threshold of 55 hours a week (O. Reg. 285/01 s.13(1)). 58 - 55 = 3 h x 27 x 1.5 = 3 x 40.50 = $121.50.",
+    "agree": true
+  }
+]

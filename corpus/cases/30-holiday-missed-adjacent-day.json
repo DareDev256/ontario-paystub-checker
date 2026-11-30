@@ -1,0 +1,124 @@
+{
+  "id": "30-holiday-missed-adjacent-day",
+  "layout": "scanned",
+  "description": "Not worked Oct 12; employee missed the next scheduled day without cause.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-10-05",
+      "end": "2026-10-18",
+      "payDate": "2026-10-23",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 20
+    },
+    "hours": {
+      "regular": 72,
+      "overtime": 0,
+      "weekly": [
+        40,
+        32
+      ]
+    },
+    "earnings": {
+      "regular": 1440,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 57.6
+    },
+    "gross": 1497.6,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 81.1
+      },
+      {
+        "label": "EI",
+        "amount": 24.41
+      },
+      {
+        "label": "Income Tax",
+        "amount": 165
+      }
+    ],
+    "net": 1227.09,
+    "vacationPaidEachCheque": true,
+    "publicHolidays": {
+      "2026-10-12": {
+        "worked": false,
+        "hoursWorked": 0,
+        "prior4WeeksWages": 3200,
+        "prior4WeeksVacationPay": 128,
+        "missedAdjacentDayWithoutCause": true,
+        "ordinarilyWorkingDay": true
+      }
+    },
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      },
+      "public_holiday_2026-10-12": {
+        "status": "flag"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "ESA s.27(3)/(1): missing the last scheduled day before or first after without reasonable cause can remove entitlement -> flag, no amount claimed (would be 166.40 otherwise). Other checks as case 06.",
+  "adjudications": [
+    {
+      "date": "2026-11-15",
+      "what": "input gained ordinarilyWorkingDay: true",
+      "why": "Engine now asks this (ESA s.26 vs s.29); expected answer unchanged."
+    }
+  ]
+}

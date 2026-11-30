@@ -1,0 +1,104 @@
+{
+  "id": "23-student-rate",
+  "layout": "dense-grid",
+  "description": "Student under 18, 26 and 24 h weeks, paid exactly the $16.90 student rate.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": true,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 0
+    },
+    "payPeriod": {
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "payDate": "2026-11-20",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 16.9
+    },
+    "hours": {
+      "regular": 50,
+      "overtime": 0,
+      "weekly": [
+        26,
+        24
+      ]
+    },
+    "earnings": {
+      "regular": 845,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 33.8
+    },
+    "gross": 878.8,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 44.28
+      },
+      {
+        "label": "EI",
+        "amount": 14.32
+      },
+      {
+        "label": "Income Tax",
+        "amount": 40
+      }
+    ],
+    "net": 780.2,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "Student rate from 2026-10-01 = $16.90. Required 50 x 16.90 = 845.00; shown 845.00 ok (general 17.95 would claim 52.50). Vacation 4% x 845 = 33.80 ok."
+}

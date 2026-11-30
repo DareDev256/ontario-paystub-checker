@@ -1,0 +1,111 @@
+{
+  "id": "09-dine-and-dash-deduction",
+  "layout": "modern-card",
+  "description": "Server docked $62.35 when a table left without paying.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "payDate": "2026-11-20",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 17.95
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1436,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 57.44
+    },
+    "gross": 1493.44,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 80.85
+      },
+      {
+        "label": "EI",
+        "amount": 24.34
+      },
+      {
+        "label": "Income Tax",
+        "amount": 164
+      },
+      {
+        "label": "Customer walkout (dine and dash)",
+        "amount": 62.35
+      }
+    ],
+    "net": 1161.9,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      },
+      "deduction_3": {
+        "status": "flag"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "Min wage required 80 x 17.95 = 1436.00, shown 1436.00 -> ok (exactly). Vacation 4% x 1436 = 57.44 ok. Deduction 3: customer leaving without paying, prohibited by s.13(5)/(6) -> flag."
+}

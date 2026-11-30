@@ -1,0 +1,21 @@
+{
+  "name": "ontario-paystub-checker",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "web"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "mutation": "node scripts/mutation.mjs",
+    "build": "npm -w packages/engine run build && npm -w web run build",
+    "deploy": "bash scripts/deploy-pages.sh"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

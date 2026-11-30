@@ -1,0 +1,116 @@
+{
+  "id": "07-thanksgiving-no-premium",
+  "layout": "classic-table",
+  "description": "Worked 8 h on Oct 12; stub pays holiday pay but no premium pay.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-10-05",
+      "end": "2026-10-18",
+      "payDate": "2026-10-23",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 20
+    },
+    "hours": {
+      "regular": 72,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1440,
+      "overtime": 0,
+      "publicHoliday": 166.4,
+      "publicHolidayPremium": 0,
+      "vacation": 64.26
+    },
+    "gross": 1670.66,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 91.39
+      },
+      {
+        "label": "EI",
+        "amount": 27.23
+      },
+      {
+        "label": "Income Tax",
+        "amount": 184
+      }
+    ],
+    "net": 1368.04,
+    "vacationPaidEachCheque": true,
+    "publicHolidays": {
+      "2026-10-12": {
+        "worked": true,
+        "hoursWorked": 8,
+        "prior4WeeksWages": 3200,
+        "prior4WeeksVacationPay": 128
+      }
+    },
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      },
+      "public_holiday_2026-10-12": {
+        "status": "short",
+        "difference": 240
+      }
+    },
+    "totalDifference": 240
+  },
+  "working": "Holiday pay = (3200+128)/20 = 166.40. Premium (ESA s.24(2), s.27(2)(b)) = 8 h x 20.00 x 1.5 = 240.00. Required 406.40. Shown 166.40 + 0.00 = 166.40. Short 240.00. Week 2 = 32 + 8 = 40 h -> no OT. Vacation: wages 1440+166.40 = 1606.40 x 4% = 64.256 -> 64.26 ok."
+}

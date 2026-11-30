@@ -1,0 +1,100 @@
+{
+  "id": "17-exempt-regulated-professional",
+  "layout": "dense-grid",
+  "description": "Regulated professional on salary-equivalent $45/h with 50 h weeks.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [
+        "regulated_professional"
+      ],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 3
+    },
+    "payPeriod": {
+      "start": "2026-10-19",
+      "end": "2026-11-01",
+      "payDate": "2026-11-06",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 45
+    },
+    "hours": {
+      "regular": 100,
+      "overtime": 0,
+      "weekly": [
+        50,
+        50
+      ]
+    },
+    "earnings": {
+      "regular": 4500,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 180
+    },
+    "gross": 4680,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 270.45
+      },
+      {
+        "label": "EI",
+        "amount": 76.28
+      },
+      {
+        "label": "Income Tax",
+        "amount": 515
+      }
+    ],
+    "net": 3818.27,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "refused"
+      },
+      "overtime": {
+        "status": "refused"
+      },
+      "vacation_pay": {
+        "status": "refused"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "regulated_professional -> overtime refused and vacation refused per conventions. Min wage 4500/100 = 45.00 ok under the general rate arithmetic.",
+  "adjudications": [
+    {
+      "date": "2026-11-15",
+      "finding": "minimum_wage",
+      "was": "ok",
+      "now": "refused",
+      "why": "O. Reg. 285/01 s.2(1): 'Parts VII, VII.1, VIII, IX, X and XI of the Act do not apply' to listed professionals; Part IX of the ESA is MINIMUM WAGE (docs/sources/o-reg-285-01-elaws-2026-11-11.txt line 467; esa line 285). The corpus author had flagged this expectation as uncertain."
+    }
+  ]
+}

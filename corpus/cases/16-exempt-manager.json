@@ -1,0 +1,106 @@
+{
+  "id": "16-exempt-manager",
+  "layout": "compact-receipt",
+  "description": "Supervisor logs 50/48 h; exemption manager_supervisor.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [
+        "manager_supervisor"
+      ],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "payDate": "2026-11-20",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 30
+    },
+    "hours": {
+      "regular": 98,
+      "overtime": 0,
+      "weekly": [
+        50,
+        48
+      ]
+    },
+    "earnings": {
+      "regular": 2940,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 117.6
+    },
+    "gross": 3057.6,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 173.92
+      },
+      {
+        "label": "EI",
+        "amount": 49.84
+      },
+      {
+        "label": "Income Tax",
+        "amount": 336
+      }
+    ],
+    "net": 2497.84,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "refused"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "manager_supervisor is exempt from Part VII.1/VIII overtime (O. Reg. 285/01 s.8) -> overtime refused. Min wage 2940/98 = 30 ok. Vacation 4% x 2940 = 117.60 ok."
+}

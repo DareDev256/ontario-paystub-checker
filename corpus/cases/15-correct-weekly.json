@@ -1,0 +1,103 @@
+{
+  "id": "15-correct-weekly",
+  "layout": "modern-card",
+  "description": "Weekly pay frequency, 38 h at $30, 6 years.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 6
+    },
+    "payPeriod": {
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "payDate": "2026-10-30",
+      "frequency": "weekly"
+    },
+    "rates": {
+      "regularHourly": 30
+    },
+    "hours": {
+      "regular": 38,
+      "overtime": 0,
+      "weekly": [
+        38
+      ]
+    },
+    "earnings": {
+      "regular": 1140,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 68.4
+    },
+    "gross": 1208.4,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 67.89
+      },
+      {
+        "label": "EI",
+        "amount": 19.7
+      },
+      {
+        "label": "Income Tax",
+        "amount": 133
+      }
+    ],
+    "net": 987.81,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "1140/38 = 30 ok. 6% x 1140 = 68.40 ok. CPP basic exemption 3500/52 = 67.31: (1208.40-67.31)x5.95% = 67.89; EI 1208.40x1.63% = 19.70. All ok."
+}

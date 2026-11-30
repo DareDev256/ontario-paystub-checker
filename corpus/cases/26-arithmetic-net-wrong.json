@@ -1,0 +1,107 @@
+{
+  "id": "26-arithmetic-net-wrong",
+  "layout": "two-column",
+  "description": "Net printed $100 above gross minus deductions.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-09-21",
+      "end": "2026-10-04",
+      "payDate": "2026-10-09",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 19
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1520,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 60.8
+    },
+    "gross": 1580.8,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 86.05
+      },
+      {
+        "label": "EI",
+        "amount": 25.77
+      },
+      {
+        "label": "Income Tax",
+        "amount": 175
+      }
+    ],
+    "net": 1393.98,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      },
+      "arithmetic": {
+        "status": "flag"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "Gross 1580.80; CPP 86.05, EI 25.77, tax 175.00 = 286.82. Correct net 1580.80-286.82 = 1293.98. Printed 1393.98, off by 100.00 > 0.02 -> arithmetic flag. Earnings sum equals gross."
+}

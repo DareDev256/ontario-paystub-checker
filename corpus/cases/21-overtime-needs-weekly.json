@@ -1,0 +1,100 @@
+{
+  "id": "21-overtime-needs-weekly",
+  "layout": "modern-card",
+  "description": "OT cannot be tested without hours per week.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-10-19",
+      "end": "2026-11-01",
+      "payDate": "2026-11-06",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 22
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0
+    },
+    "earnings": {
+      "regular": 1760,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 70.4
+    },
+    "gross": 1830.4,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 100.9
+      },
+      {
+        "label": "EI",
+        "amount": 29.84
+      },
+      {
+        "label": "Income Tax",
+        "amount": 201
+      }
+    ],
+    "net": 1498.66,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "needs_info"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "No hours.weekly -> overtime needs_info. Min wage 1760/80=22 ok. Vacation 4% x 1760 = 70.40 ok."
+}

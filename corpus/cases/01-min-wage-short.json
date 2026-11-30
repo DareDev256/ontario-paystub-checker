@@ -1,0 +1,105 @@
+{
+  "id": "01-min-wage-short",
+  "layout": "classic-table",
+  "description": "Retail clerk paid $16.50/h, below the $17.95 general rate in force 2026-10-19.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-10-19",
+      "end": "2026-11-01",
+      "payDate": "2026-11-06",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 16.5
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1320,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 52.8
+    },
+    "gross": 1372.8,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 73.67
+      },
+      {
+        "label": "EI",
+        "amount": 22.38
+      },
+      {
+        "label": "Income Tax",
+        "amount": 151
+      }
+    ],
+    "net": 1125.75,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "short",
+        "difference": 116
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 116
+  },
+  "working": "Rate in force on start 2026-10-19 = $17.95 (from 2026-10-01). Required = 80 x 17.95 = 1436.00. Regular pay shown 1320.00 (80 x 16.50). Short = 1436.00 - 1320.00 = 116.00. Overtime: weeks 40,40 never exceed 44 -> ok. Vacation: 2 yrs -> 4% x 1320.00 = 52.80, shown 52.80 -> ok. Deductions CPP/EI/tax ok; CPP exp (1372.80-134.62)x5.95%=73.67, EI 1372.80x1.63%=22.38."
+}

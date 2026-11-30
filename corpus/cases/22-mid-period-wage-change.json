@@ -1,0 +1,113 @@
+{
+  "id": "22-mid-period-wage-change",
+  "layout": "compact-receipt",
+  "description": "Pay period straddles Oct 1; rate on start date is $17.60. Paid $17.70.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 1
+    },
+    "payPeriod": {
+      "start": "2026-09-28",
+      "end": "2026-10-11",
+      "payDate": "2026-10-16",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 17.7
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1416,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 56.64
+    },
+    "gross": 1472.64,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 79.61
+      },
+      {
+        "label": "EI",
+        "amount": 24
+      },
+      {
+        "label": "Income Tax",
+        "amount": 162
+      }
+    ],
+    "net": 1207.03,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "flag"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "Start 2026-09-28 -> rate in force $17.60 (conservative convention). Required 80 x 17.60 = 1408.00; shown 1416.00 (80 x 17.70) -> ok (a checker using 17.95 would claim 20.00 short). Vacation 4% x 1416 = 56.64 ok.",
+  "adjudications": [
+    {
+      "date": "2026-11-15",
+      "finding": "minimum_wage",
+      "was": "ok",
+      "now": "flag",
+      "why": "The ok expectation encoded the checker's earlier start-of-period convention given to the corpus author, not the law. Under ESA s.23.1 the $17.95 rate applies to hours worked from 2026-10-01 (ontario.ca minimum wage page); $17.70 for all hours is below it for the hours from Oct 1. The engine cannot split the period, so it flags without a number. Raised by the round-2 audit (C3)."
+    }
+  ]
+}

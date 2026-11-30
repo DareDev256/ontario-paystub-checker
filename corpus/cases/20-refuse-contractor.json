@@ -1,0 +1,79 @@
+{
+  "id": "20-refuse-contractor",
+  "layout": "two-column",
+  "description": "Person confirmed they are not an employee.",
+  "input": {
+    "province": "ON",
+    "isEmployee": false,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 0
+    },
+    "payPeriod": {
+      "start": "2026-10-19",
+      "end": "2026-11-01",
+      "payDate": "2026-11-06",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 40
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 3200,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 0
+    },
+    "gross": 3200,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 182.39
+      },
+      {
+        "label": "EI",
+        "amount": 52.16
+      },
+      {
+        "label": "Income Tax",
+        "amount": 352
+      }
+    ],
+    "net": 2613.45,
+    "vacationPaidEachCheque": false,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": false
+    }
+  },
+  "expected": {
+    "refused": true,
+    "findings": {},
+    "totalDifference": 0
+  },
+  "working": "isEmployee=false. ESA does not apply; whole check refused, no findings."
+}

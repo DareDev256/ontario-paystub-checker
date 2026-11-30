@@ -1,0 +1,124 @@
+{
+  "id": "06-thanksgiving-unpaid",
+  "layout": "scanned",
+  "description": "Monday Oct 12 is a public holiday, employee did not work it, stub shows $0.00 holiday pay.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-10-05",
+      "end": "2026-10-18",
+      "payDate": "2026-10-23",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 20
+    },
+    "hours": {
+      "regular": 72,
+      "overtime": 0,
+      "weekly": [
+        40,
+        32
+      ]
+    },
+    "earnings": {
+      "regular": 1440,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 57.6
+    },
+    "gross": 1497.6,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 81.1
+      },
+      {
+        "label": "EI",
+        "amount": 24.41
+      },
+      {
+        "label": "Income Tax",
+        "amount": 165
+      }
+    ],
+    "net": 1227.09,
+    "vacationPaidEachCheque": true,
+    "publicHolidays": {
+      "2026-10-12": {
+        "worked": false,
+        "hoursWorked": 0,
+        "prior4WeeksWages": 3200,
+        "prior4WeeksVacationPay": 128,
+        "ordinarilyWorkingDay": true
+      }
+    },
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      },
+      "public_holiday_2026-10-12": {
+        "status": "short",
+        "difference": 166.4
+      }
+    },
+    "totalDifference": 166.4
+  },
+  "working": "ESA s.24(1): (regular wages + vacation pay in the 4 work weeks before the holiday's work week) / 20 = (3200.00 + 128.00)/20 = 3328/20 = 166.40. Not worked -> required 166.40. Shown 0 + 0. Short 166.40. Week 2 = 32 h, week 1 = 40 -> no OT. Vacation wages 1440 x 4% = 57.60 ok.",
+  "adjudications": [
+    {
+      "date": "2026-11-15",
+      "what": "input gained ordinarilyWorkingDay: true",
+      "why": "The engine now asks whether the holiday would normally have been a working day (ESA s.26 vs s.29) instead of assuming it. Monday Oct 12 is a normal working day for this Monday-to-Friday stub. Expected answer unchanged."
+    }
+  ]
+}

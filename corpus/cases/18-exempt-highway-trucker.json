@@ -1,0 +1,104 @@
+{
+  "id": "18-exempt-highway-trucker",
+  "layout": "scanned",
+  "description": "Highway transport driver, 55 h each week, no overtime paid.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": "highway_transport"
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-09-21",
+      "end": "2026-10-04",
+      "payDate": "2026-10-09",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 24
+    },
+    "hours": {
+      "regular": 110,
+      "overtime": 0,
+      "weekly": [
+        55,
+        55
+      ]
+    },
+    "earnings": {
+      "regular": 2640,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 105.6
+    },
+    "gross": 2745.6,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 155.35
+      },
+      {
+        "label": "EI",
+        "amount": 44.75
+      },
+      {
+        "label": "Income Tax",
+        "amount": 302
+      }
+    ],
+    "net": 2243.5,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "O. Reg. 285/01 s.18(1): OT only past 60 h/week. 55 < 60 -> required 0, shown 0 -> ok. (A 44 h threshold would wrongly claim 22 h x 36 = 792.) Min wage 2640/110 = 24 ok. Vacation 4% x 2640 = 105.60 ok."
+}

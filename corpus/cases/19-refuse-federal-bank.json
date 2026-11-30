@@ -1,0 +1,79 @@
+{
+  "id": "19-refuse-federal-bank",
+  "layout": "classic-table",
+  "description": "Employee of a chartered bank branch: Canada Labour Code, not ESA.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": true,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "payDate": "2026-11-20",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 22
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1760,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 70.4
+    },
+    "gross": 1830.4,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 100.9
+      },
+      {
+        "label": "EI",
+        "amount": 29.84
+      },
+      {
+        "label": "Income Tax",
+        "amount": 201
+      }
+    ],
+    "net": 1498.66,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": true,
+    "findings": {},
+    "totalDifference": 0
+  },
+  "working": "Banks are federally regulated. Whole check refused: refused=true, no findings, total 0."
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ontario-employment-standards",
+  "version": "0.1.0",
+  "description": "Ontario Employment Standards Act rules as tested code: checks a paystub for overtime, public holiday pay, vacation pay, minimum wage, wage statement contents and deductions, with the section cited and a refusal when unsure.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }, "./rules": "./dist/rules/on-esa.json" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc -p tsconfig.json && cp src/rules/on-esa.json dist/rules/on-esa.json" },
+  "license": "MIT",
+  "homepage": "https://ontariopaystubchecker.ca",
+  "repository": { "type": "git", "url": "git+https://github.com/DareDev256/ontario-paystub-checker.git", "directory": "packages/engine" },
+  "keywords": ["ontario", "employment-standards", "esa", "paystub", "payroll", "minimum-wage", "overtime", "public-holiday-pay", "vacation-pay", "rules-as-code"]
+}

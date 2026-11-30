@@ -1,0 +1,1030 @@
+{
+  "10": {
+    "case": "10-stmt-missing-net",
+    "layout": "compact-receipt",
+    "dateFormat": "MM/DD/YY",
+    "employer": "Pinecrest Home Services Inc.",
+    "employee": "Dana R. Whitfield",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 19.5,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1560,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 62.4,
+    "gross": 1622.4,
+    "net": null,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 88.52
+      },
+      {
+        "label": "EI",
+        "amount": 26.45
+      },
+      {
+        "label": "Income Tax",
+        "amount": 178
+      }
+    ]
+  },
+  "11": {
+    "case": "11-correct-plain",
+    "layout": "dense-grid",
+    "dateFormat": "YYYY-MM-DD",
+    "employer": "Willowmere Print & Pack Ltd.",
+    "employee": "Marcus T. Okonkwo-Reid",
+    "payPeriodStart": "2026-09-21",
+    "payPeriodEnd": "2026-10-04",
+    "payDate": "2026-10-09",
+    "rate": 19,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1520,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 60.8,
+    "gross": 1580.8,
+    "net": 1294.98,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 86.05
+      },
+      {
+        "label": "EI",
+        "amount": 25.77
+      },
+      {
+        "label": "Income Tax",
+        "amount": 174
+      }
+    ]
+  },
+  "12": {
+    "case": "12-correct-overtime",
+    "layout": "scanned",
+    "dateFormat": "Mon D YYYY",
+    "employer": "Larkfield Provisions Ltd.",
+    "employee": "Priya S. Nandakumar",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 25,
+    "regularHours": 84,
+    "overtimeHours": 4,
+    "regular": 2100,
+    "overtime": 150,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 90,
+    "gross": 2340,
+    "net": 1913.64,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 131.22
+      },
+      {
+        "label": "EI",
+        "amount": 38.14
+      },
+      {
+        "label": "Income Tax",
+        "amount": 257
+      }
+    ]
+  },
+  "13": {
+    "case": "13-correct-holiday-worked",
+    "layout": "classic-table",
+    "dateFormat": "MM/DD/YYYY",
+    "employer": "Northbend Hospitality Group Inc.",
+    "employee": "Jordan L. Beaulieu",
+    "payPeriodStart": "2026-10-05",
+    "payPeriodEnd": "2026-10-18",
+    "payDate": "2026-10-23",
+    "rate": 21,
+    "regularHours": 72,
+    "overtimeHours": null,
+    "regular": 1512,
+    "overtime": null,
+    "publicHoliday": 174.72,
+    "publicHolidayPremium": 252,
+    "vacation": 77.55,
+    "gross": 2016.27,
+    "net": 1649.44,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 111.96
+      },
+      {
+        "label": "EI",
+        "amount": 32.87
+      },
+      {
+        "label": "Income Tax",
+        "amount": 222
+      }
+    ]
+  },
+  "14": {
+    "case": "14-correct-6pct",
+    "layout": "two-column",
+    "dateFormat": "Mon D, YYYY",
+    "employer": "Cedar Hollow Cafe",
+    "employee": "Tess A. Marchetti",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 24,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1920,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 115.2,
+    "gross": 2035.2,
+    "net": 1664.95,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 113.08
+      },
+      {
+        "label": "EI",
+        "amount": 33.17
+      },
+      {
+        "label": "Income Tax",
+        "amount": 224
+      }
+    ]
+  },
+  "15": {
+    "case": "15-correct-weekly",
+    "layout": "modern-card",
+    "dateFormat": "D Mon YYYY",
+    "employer": "Tallgrass Logistics Corp.",
+    "employee": "Omar K. Haddad",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-10-25",
+    "payDate": "2026-10-30",
+    "rate": 30,
+    "regularHours": 38,
+    "overtimeHours": null,
+    "regular": 1140,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 68.4,
+    "gross": 1208.4,
+    "net": 987.81,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 67.89
+      },
+      {
+        "label": "EI",
+        "amount": 19.7
+      },
+      {
+        "label": "Income Tax",
+        "amount": 133
+      }
+    ]
+  },
+  "16": {
+    "case": "16-exempt-manager",
+    "layout": "compact-receipt",
+    "dateFormat": "MM/DD/YY",
+    "employer": "Pinecrest Home Services Inc.",
+    "employee": "Lena V. Kowalczyk",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 30,
+    "regularHours": 98,
+    "overtimeHours": null,
+    "regular": 2940,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 117.6,
+    "gross": 3057.6,
+    "net": 2497.84,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 173.92
+      },
+      {
+        "label": "EI",
+        "amount": 49.84
+      },
+      {
+        "label": "Income Tax",
+        "amount": 336
+      }
+    ]
+  },
+  "17": {
+    "case": "17-exempt-regulated-professional",
+    "layout": "dense-grid",
+    "dateFormat": "YYYY-MM-DD",
+    "employer": "Willowmere Print & Pack Ltd.",
+    "employee": "Aaliyah N. Brooks",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 45,
+    "regularHours": 100,
+    "overtimeHours": null,
+    "regular": 4500,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 180,
+    "gross": 4680,
+    "net": 3818.27,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 270.45
+      },
+      {
+        "label": "EI",
+        "amount": 76.28
+      },
+      {
+        "label": "Income Tax",
+        "amount": 515
+      }
+    ]
+  },
+  "18": {
+    "case": "18-exempt-highway-trucker",
+    "layout": "scanned",
+    "dateFormat": "Mon D YYYY",
+    "employer": "Larkfield Provisions Ltd.",
+    "employee": "Henry J. Fontaine",
+    "payPeriodStart": "2026-09-21",
+    "payPeriodEnd": "2026-10-04",
+    "payDate": "2026-10-09",
+    "rate": 24,
+    "regularHours": 110,
+    "overtimeHours": null,
+    "regular": 2640,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 105.6,
+    "gross": 2745.6,
+    "net": 2243.5,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 155.35
+      },
+      {
+        "label": "EI",
+        "amount": 44.75
+      },
+      {
+        "label": "Income Tax",
+        "amount": 302
+      }
+    ]
+  },
+  "19": {
+    "case": "19-refuse-federal-bank",
+    "layout": "classic-table",
+    "dateFormat": "MM/DD/YYYY",
+    "employer": "Merrowdale Trust Bank",
+    "employee": "Sofia M. Delgado",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 22,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1760,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 70.4,
+    "gross": 1830.4,
+    "net": 1498.66,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 100.9
+      },
+      {
+        "label": "EI",
+        "amount": 29.84
+      },
+      {
+        "label": "Income Tax",
+        "amount": 201
+      }
+    ]
+  },
+  "20": {
+    "case": "20-refuse-contractor",
+    "layout": "two-column",
+    "dateFormat": "Mon D, YYYY",
+    "employer": "Cedar Hollow Cafe",
+    "employee": "Dana R. Whitfield",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 40,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 3200,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": null,
+    "gross": 3200,
+    "net": 2613.45,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 182.39
+      },
+      {
+        "label": "EI",
+        "amount": 52.16
+      },
+      {
+        "label": "Income Tax",
+        "amount": 352
+      }
+    ]
+  },
+  "21": {
+    "case": "21-overtime-needs-weekly",
+    "layout": "modern-card",
+    "dateFormat": "D Mon YYYY",
+    "employer": "Tallgrass Logistics Corp.",
+    "employee": "Marcus T. Okonkwo-Reid",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 22,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1760,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 70.4,
+    "gross": 1830.4,
+    "net": 1498.66,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 100.9
+      },
+      {
+        "label": "EI",
+        "amount": 29.84
+      },
+      {
+        "label": "Income Tax",
+        "amount": 201
+      }
+    ]
+  },
+  "22": {
+    "case": "22-mid-period-wage-change",
+    "layout": "compact-receipt",
+    "dateFormat": "MM/DD/YY",
+    "employer": "Pinecrest Home Services Inc.",
+    "employee": "Priya S. Nandakumar",
+    "payPeriodStart": "2026-09-28",
+    "payPeriodEnd": "2026-10-11",
+    "payDate": "2026-10-16",
+    "rate": 17.7,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1416,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 56.64,
+    "gross": 1472.64,
+    "net": 1207.03,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 79.61
+      },
+      {
+        "label": "EI",
+        "amount": 24
+      },
+      {
+        "label": "Income Tax",
+        "amount": 162
+      }
+    ]
+  },
+  "23": {
+    "case": "23-student-rate",
+    "layout": "dense-grid",
+    "dateFormat": "YYYY-MM-DD",
+    "employer": "Willowmere Print & Pack Ltd.",
+    "employee": "Jordan L. Beaulieu",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 16.9,
+    "regularHours": 50,
+    "overtimeHours": null,
+    "regular": 845,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 33.8,
+    "gross": 878.8,
+    "net": 780.2,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 44.28
+      },
+      {
+        "label": "EI",
+        "amount": 14.32
+      },
+      {
+        "label": "Income Tax",
+        "amount": 40
+      }
+    ]
+  },
+  "24": {
+    "case": "24-homeworker-short",
+    "layout": "scanned",
+    "dateFormat": "Mon D YYYY",
+    "employer": "Larkfield Provisions Ltd.",
+    "employee": "Tess A. Marchetti",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 18.5,
+    "regularHours": 40,
+    "overtimeHours": null,
+    "regular": 740,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": null,
+    "gross": 740,
+    "net": 651.92,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 36.02
+      },
+      {
+        "label": "EI",
+        "amount": 12.06
+      },
+      {
+        "label": "Income Tax",
+        "amount": 40
+      }
+    ]
+  },
+  "25": {
+    "case": "25-cpp-over-deduction",
+    "layout": "classic-table",
+    "dateFormat": "MM/DD/YYYY",
+    "employer": "Northbend Hospitality Group Inc.",
+    "employee": "Omar K. Haddad",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 24,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1920,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 76.8,
+    "gross": 1996.8,
+    "net": 1545.75,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 138.5
+      },
+      {
+        "label": "EI",
+        "amount": 32.55
+      },
+      {
+        "label": "Income Tax",
+        "amount": 280
+      }
+    ]
+  },
+  "26": {
+    "case": "26-arithmetic-net-wrong",
+    "layout": "two-column",
+    "dateFormat": "Mon D, YYYY",
+    "employer": "Cedar Hollow Cafe",
+    "employee": "Lena V. Kowalczyk",
+    "payPeriodStart": "2026-09-21",
+    "payPeriodEnd": "2026-10-04",
+    "payDate": "2026-10-09",
+    "rate": 19,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1520,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 60.8,
+    "gross": 1580.8,
+    "net": 1393.98,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 86.05
+      },
+      {
+        "label": "EI",
+        "amount": 25.77
+      },
+      {
+        "label": "Income Tax",
+        "amount": 175
+      }
+    ]
+  },
+  "27": {
+    "case": "27-overtime-time-off",
+    "layout": "modern-card",
+    "dateFormat": "D Mon YYYY",
+    "employer": "Tallgrass Logistics Corp.",
+    "employee": "Aaliyah N. Brooks",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 20,
+    "regularHours": 84,
+    "overtimeHours": null,
+    "regular": 1680,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 67.2,
+    "gross": 1747.2,
+    "net": 1430.77,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 95.95
+      },
+      {
+        "label": "EI",
+        "amount": 28.48
+      },
+      {
+        "label": "Income Tax",
+        "amount": 192
+      }
+    ]
+  },
+  "28": {
+    "case": "28-overtime-seasonal-hospitality",
+    "layout": "compact-receipt",
+    "dateFormat": "MM/DD/YY",
+    "employer": "Pinecrest Home Services Inc.",
+    "employee": "Henry J. Fontaine",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 19,
+    "regularHours": 94,
+    "overtimeHours": 2,
+    "regular": 1786,
+    "overtime": 38,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 72.96,
+    "gross": 1896.96,
+    "net": 1552.18,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 104.86
+      },
+      {
+        "label": "EI",
+        "amount": 30.92
+      },
+      {
+        "label": "Income Tax",
+        "amount": 209
+      }
+    ]
+  },
+  "29": {
+    "case": "29-overtime-averaging-agreement",
+    "layout": "dense-grid",
+    "dateFormat": "YYYY-MM-DD",
+    "employer": "Willowmere Print & Pack Ltd.",
+    "employee": "Sofia M. Delgado",
+    "payPeriodStart": "2026-09-21",
+    "payPeriodEnd": "2026-10-04",
+    "payDate": "2026-10-09",
+    "rate": 23,
+    "regularHours": 88,
+    "overtimeHours": null,
+    "regular": 2024,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 80.96,
+    "gross": 2104.96,
+    "net": 1721.41,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 117.24
+      },
+      {
+        "label": "EI",
+        "amount": 34.31
+      },
+      {
+        "label": "Income Tax",
+        "amount": 232
+      }
+    ]
+  },
+  "30": {
+    "case": "30-holiday-missed-adjacent-day",
+    "layout": "scanned",
+    "dateFormat": "Mon D YYYY",
+    "employer": "Larkfield Provisions Ltd.",
+    "employee": "Dana R. Whitfield",
+    "payPeriodStart": "2026-10-05",
+    "payPeriodEnd": "2026-10-18",
+    "payDate": "2026-10-23",
+    "rate": 20,
+    "regularHours": 72,
+    "overtimeHours": null,
+    "regular": 1440,
+    "overtime": null,
+    "publicHoliday": 0,
+    "publicHolidayPremium": null,
+    "vacation": 57.6,
+    "gross": 1497.6,
+    "net": 1227.09,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 81.1
+      },
+      {
+        "label": "EI",
+        "amount": 24.41
+      },
+      {
+        "label": "Income Tax",
+        "amount": 165
+      }
+    ]
+  },
+  "01": {
+    "case": "01-min-wage-short",
+    "layout": "classic-table",
+    "dateFormat": "MM/DD/YYYY",
+    "employer": "Northbend Hospitality Group Inc.",
+    "employee": "Marcus T. Okonkwo-Reid",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 16.5,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1320,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 52.8,
+    "gross": 1372.8,
+    "net": 1125.75,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 73.67
+      },
+      {
+        "label": "EI",
+        "amount": 22.38
+      },
+      {
+        "label": "Income Tax",
+        "amount": 151
+      }
+    ]
+  },
+  "02": {
+    "case": "02-overtime-one-week",
+    "layout": "two-column",
+    "dateFormat": "Mon D, YYYY",
+    "employer": "Cedar Hollow Cafe",
+    "employee": "Priya S. Nandakumar",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 20,
+    "regularHours": 84,
+    "overtimeHours": 6,
+    "regular": 1680,
+    "overtime": 120,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 72,
+    "gross": 1872,
+    "net": 1532.12,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 103.37
+      },
+      {
+        "label": "EI",
+        "amount": 30.51
+      },
+      {
+        "label": "Income Tax",
+        "amount": 206
+      }
+    ]
+  },
+  "03": {
+    "case": "03-averaged-46-42",
+    "layout": "modern-card",
+    "dateFormat": "D Mon YYYY",
+    "employer": "Tallgrass Logistics Corp.",
+    "employee": "Jordan L. Beaulieu",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 22,
+    "regularHours": 88,
+    "overtimeHours": null,
+    "regular": 1936,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 77.44,
+    "gross": 2013.44,
+    "net": 1647.83,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 111.79
+      },
+      {
+        "label": "EI",
+        "amount": 32.82
+      },
+      {
+        "label": "Income Tax",
+        "amount": 221
+      }
+    ]
+  },
+  "04": {
+    "case": "04-vacation-4pct-short",
+    "layout": "compact-receipt",
+    "dateFormat": "MM/DD/YY",
+    "employer": "Pinecrest Home Services Inc.",
+    "employee": "Tess A. Marchetti",
+    "payPeriodStart": "2026-09-21",
+    "payPeriodEnd": "2026-10-04",
+    "payDate": "2026-10-09",
+    "rate": 20,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1600,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 48,
+    "gross": 1648,
+    "net": 1350.09,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 90.05
+      },
+      {
+        "label": "EI",
+        "amount": 26.86
+      },
+      {
+        "label": "Income Tax",
+        "amount": 181
+      }
+    ]
+  },
+  "05": {
+    "case": "05-vacation-6pct-short",
+    "layout": "dense-grid",
+    "dateFormat": "YYYY-MM-DD",
+    "employer": "Willowmere Print & Pack Ltd.",
+    "employee": "Omar K. Haddad",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 21,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1680,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 67.2,
+    "gross": 1747.2,
+    "net": 1430.77,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 95.95
+      },
+      {
+        "label": "EI",
+        "amount": 28.48
+      },
+      {
+        "label": "Income Tax",
+        "amount": 192
+      }
+    ]
+  },
+  "06": {
+    "case": "06-thanksgiving-unpaid",
+    "layout": "scanned",
+    "dateFormat": "Mon D YYYY",
+    "employer": "Larkfield Provisions Ltd.",
+    "employee": "Lena V. Kowalczyk",
+    "payPeriodStart": "2026-10-05",
+    "payPeriodEnd": "2026-10-18",
+    "payDate": "2026-10-23",
+    "rate": 20,
+    "regularHours": 72,
+    "overtimeHours": null,
+    "regular": 1440,
+    "overtime": null,
+    "publicHoliday": 0,
+    "publicHolidayPremium": null,
+    "vacation": 57.6,
+    "gross": 1497.6,
+    "net": 1227.09,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 81.1
+      },
+      {
+        "label": "EI",
+        "amount": 24.41
+      },
+      {
+        "label": "Income Tax",
+        "amount": 165
+      }
+    ]
+  },
+  "07": {
+    "case": "07-thanksgiving-no-premium",
+    "layout": "classic-table",
+    "dateFormat": "MM/DD/YYYY",
+    "employer": "Northbend Hospitality Group Inc.",
+    "employee": "Aaliyah N. Brooks",
+    "payPeriodStart": "2026-10-05",
+    "payPeriodEnd": "2026-10-18",
+    "payDate": "2026-10-23",
+    "rate": 20,
+    "regularHours": 72,
+    "overtimeHours": null,
+    "regular": 1440,
+    "overtime": null,
+    "publicHoliday": 166.4,
+    "publicHolidayPremium": 0,
+    "vacation": 64.26,
+    "gross": 1670.66,
+    "net": 1368.04,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 91.39
+      },
+      {
+        "label": "EI",
+        "amount": 27.23
+      },
+      {
+        "label": "Income Tax",
+        "amount": 184
+      }
+    ]
+  },
+  "08": {
+    "case": "08-till-shortage-deduction",
+    "layout": "two-column",
+    "dateFormat": "Mon D, YYYY",
+    "employer": "Cedar Hollow Cafe",
+    "employee": "Henry J. Fontaine",
+    "payPeriodStart": "2026-10-19",
+    "payPeriodEnd": "2026-11-01",
+    "payDate": "2026-11-06",
+    "rate": 18.5,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1480,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 59.2,
+    "gross": 1539.2,
+    "net": 1221.54,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 83.57
+      },
+      {
+        "label": "EI",
+        "amount": 25.09
+      },
+      {
+        "label": "Income Tax",
+        "amount": 169
+      },
+      {
+        "label": "Till shortage",
+        "amount": 40
+      }
+    ]
+  },
+  "09": {
+    "case": "09-dine-and-dash-deduction",
+    "layout": "modern-card",
+    "dateFormat": "D Mon YYYY",
+    "employer": "Tallgrass Logistics Corp.",
+    "employee": "Sofia M. Delgado",
+    "payPeriodStart": "2026-11-02",
+    "payPeriodEnd": "2026-11-15",
+    "payDate": "2026-11-20",
+    "rate": 17.95,
+    "regularHours": 80,
+    "overtimeHours": null,
+    "regular": 1436,
+    "overtime": null,
+    "publicHoliday": null,
+    "publicHolidayPremium": null,
+    "vacation": 57.44,
+    "gross": 1493.44,
+    "net": 1161.9,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 80.85
+      },
+      {
+        "label": "EI",
+        "amount": 24.34
+      },
+      {
+        "label": "Income Tax",
+        "amount": 164
+      },
+      {
+        "label": "Customer walkout (dine and dash)",
+        "amount": 62.35
+      }
+    ]
+  }
+}

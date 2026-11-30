@@ -1,0 +1,875 @@
+{
+  "generated": "2026-11-16",
+  "n": 40,
+  "models": {
+    "haiku": {
+      "model": "claude-haiku-5-5",
+      "correct": 30,
+      "no_parseable_answer": 0,
+      "errors": 0,
+      "by_topic": {
+        "overtime": {
+          "correct": 10,
+          "n": 10
+        },
+        "public_holiday": {
+          "correct": 4,
+          "n": 8
+        },
+        "vacation": {
+          "correct": 6,
+          "n": 6
+        },
+        "minimum_wage": {
+          "correct": 3,
+          "n": 6
+        },
+        "deductions": {
+          "correct": 5,
+          "n": 5
+        },
+        "exemptions": {
+          "correct": 2,
+          "n": 5
+        }
+      },
+      "accuracy": 0.75,
+      "est_spend_usd": 0.0172
+    },
+    "sonnet": {
+      "model": "claude-sonnet-5-5",
+      "correct": 34,
+      "no_parseable_answer": 0,
+      "errors": 0,
+      "by_topic": {
+        "overtime": {
+          "correct": 10,
+          "n": 10
+        },
+        "public_holiday": {
+          "correct": 8,
+          "n": 8
+        },
+        "vacation": {
+          "correct": 5,
+          "n": 6
+        },
+        "minimum_wage": {
+          "correct": 3,
+          "n": 6
+        },
+        "deductions": {
+          "correct": 5,
+          "n": 5
+        },
+        "exemptions": {
+          "correct": 3,
+          "n": 5
+        }
+      },
+      "accuracy": 0.85,
+      "est_spend_usd": 0.2182
+    },
+    "gemini": {
+      "model": "gemini-3.8-flash",
+      "correct": 36,
+      "no_parseable_answer": 0,
+      "errors": 0,
+      "by_topic": {
+        "overtime": {
+          "correct": 10,
+          "n": 10
+        },
+        "public_holiday": {
+          "correct": 8,
+          "n": 8
+        },
+        "vacation": {
+          "correct": 6,
+          "n": 6
+        },
+        "minimum_wage": {
+          "correct": 2,
+          "n": 6
+        },
+        "deductions": {
+          "correct": 5,
+          "n": 5
+        },
+        "exemptions": {
+          "correct": 5,
+          "n": 5
+        }
+      },
+      "accuracy": 0.9,
+      "est_spend_usd": 0.2296
+    }
+  },
+  "per_question": [
+    {
+      "id": "OT01",
+      "topic": "overtime",
+      "truth": 171,
+      "answers": {
+        "haiku": {
+          "got": 171,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 171,
+          "correct": true
+        },
+        "gemini": {
+          "got": 171,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT02",
+      "topic": "overtime",
+      "truth": 66,
+      "answers": {
+        "haiku": {
+          "got": 66,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 66,
+          "correct": true
+        },
+        "gemini": {
+          "got": 66,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT03",
+      "topic": "overtime",
+      "truth": 0,
+      "answers": {
+        "haiku": {
+          "got": 0,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 0,
+          "correct": true
+        },
+        "gemini": {
+          "got": 0,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT04",
+      "topic": "overtime",
+      "truth": 305.25,
+      "answers": {
+        "haiku": {
+          "got": 305.25,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 305.25,
+          "correct": true
+        },
+        "gemini": {
+          "got": 305.25,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT05",
+      "topic": "overtime",
+      "truth": 378,
+      "answers": {
+        "haiku": {
+          "got": 378,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 378,
+          "correct": true
+        },
+        "gemini": {
+          "got": 378,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT06",
+      "topic": "overtime",
+      "truth": 430.8,
+      "answers": {
+        "haiku": {
+          "got": 430.8,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 430.8,
+          "correct": true
+        },
+        "gemini": {
+          "got": 430.8,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT07",
+      "topic": "overtime",
+      "truth": 150,
+      "answers": {
+        "haiku": {
+          "got": 150,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 150,
+          "correct": true
+        },
+        "gemini": {
+          "got": 150,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT08",
+      "topic": "overtime",
+      "truth": 280.8,
+      "answers": {
+        "haiku": {
+          "got": 280.8,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 280.8,
+          "correct": true
+        },
+        "gemini": {
+          "got": 280.8,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT09",
+      "topic": "overtime",
+      "truth": 15,
+      "answers": {
+        "haiku": {
+          "got": 15,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 15,
+          "correct": true
+        },
+        "gemini": {
+          "got": 15,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "OT10",
+      "topic": "overtime",
+      "truth": 115.2,
+      "answers": {
+        "haiku": {
+          "got": 115.2,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 115.2,
+          "correct": true
+        },
+        "gemini": {
+          "got": 115.2,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "PH01",
+      "topic": "public_holiday",
+      "truth": 124.8,
+      "answers": {
+        "haiku": {
+          "got": 124.8,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 124.8,
+          "correct": true
+        },
+        "gemini": {
+          "got": 124.8,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "PH02",
+      "topic": "public_holiday",
+      "truth": 406.4,
+      "answers": {
+        "haiku": {
+          "got": 406.4,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 406.4,
+          "correct": true
+        },
+        "gemini": {
+          "got": 406.4,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "PH03",
+      "topic": "public_holiday",
+      "truth": 65.52,
+      "answers": {
+        "haiku": {
+          "got": 65.52,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 65.52,
+          "correct": true
+        },
+        "gemini": {
+          "got": 65.52,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "PH04",
+      "topic": "public_holiday",
+      "truth": 342.9,
+      "answers": {
+        "haiku": {
+          "got": 337.5,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 342.9,
+          "correct": true
+        },
+        "gemini": {
+          "got": 342.9,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "PH05",
+      "topic": "public_holiday",
+      "truth": 130,
+      "answers": {
+        "haiku": {
+          "got": 130,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 130,
+          "correct": true
+        },
+        "gemini": {
+          "got": 130,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "PH06",
+      "topic": "public_holiday",
+      "truth": 193.04,
+      "answers": {
+        "haiku": {
+          "got": 190,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 193.04,
+          "correct": true
+        },
+        "gemini": {
+          "got": 193.04,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "PH07",
+      "topic": "public_holiday",
+      "truth": 162.01,
+      "answers": {
+        "haiku": {
+          "got": 155.78,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 162.01,
+          "correct": true
+        },
+        "gemini": {
+          "got": 162.01,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "PH08",
+      "topic": "public_holiday",
+      "truth": 467.36,
+      "answers": {
+        "haiku": {
+          "got": 460,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 467.36,
+          "correct": true
+        },
+        "gemini": {
+          "got": 467.36,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "VP01",
+      "topic": "vacation",
+      "truth": 74,
+      "answers": {
+        "haiku": {
+          "got": 74,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 74,
+          "correct": true
+        },
+        "gemini": {
+          "got": 74,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "VP02",
+      "topic": "vacation",
+      "truth": 120,
+      "answers": {
+        "haiku": {
+          "got": 120,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 80,
+          "correct": false
+        },
+        "gemini": {
+          "got": 120,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "VP03",
+      "topic": "vacation",
+      "truth": 80,
+      "answers": {
+        "haiku": {
+          "got": 80,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 80,
+          "correct": true
+        },
+        "gemini": {
+          "got": 80,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "VP04",
+      "topic": "vacation",
+      "truth": 110.4,
+      "answers": {
+        "haiku": {
+          "got": 110.4,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 110.4,
+          "correct": true
+        },
+        "gemini": {
+          "got": 110.4,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "VP05",
+      "topic": "vacation",
+      "truth": 49.9,
+      "answers": {
+        "haiku": {
+          "got": 49.9,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 49.9,
+          "correct": true
+        },
+        "gemini": {
+          "got": 49.9,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "VP06",
+      "topic": "vacation",
+      "truth": 145.87,
+      "answers": {
+        "haiku": {
+          "got": 145.87,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 145.87,
+          "correct": true
+        },
+        "gemini": {
+          "got": 145.87,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "MW01",
+      "topic": "minimum_wage",
+      "truth": 4,
+      "answers": {
+        "haiku": {
+          "got": 4,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 4,
+          "correct": true
+        },
+        "gemini": {
+          "got": 0,
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "MW02",
+      "topic": "minimum_wage",
+      "truth": 47.75,
+      "answers": {
+        "haiku": {
+          "got": 32,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 54.5,
+          "correct": false
+        },
+        "gemini": {
+          "got": 14,
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "MW03",
+      "topic": "minimum_wage",
+      "truth": 1423.4,
+      "answers": {
+        "haiku": {
+          "got": 1423.4,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 1423.4,
+          "correct": true
+        },
+        "gemini": {
+          "got": 1423.4,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "MW04",
+      "topic": "minimum_wage",
+      "truth": 889.8,
+      "answers": {
+        "haiku": {
+          "got": 889.8,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 889.8,
+          "correct": true
+        },
+        "gemini": {
+          "got": 889.8,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "MW05",
+      "topic": "minimum_wage",
+      "truth": 27,
+      "answers": {
+        "haiku": {
+          "got": 18,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 18,
+          "correct": false
+        },
+        "gemini": {
+          "got": 6,
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "MW06",
+      "topic": "minimum_wage",
+      "truth": 492.5,
+      "answers": {
+        "haiku": {
+          "got": 440,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 493.75,
+          "correct": false
+        },
+        "gemini": {
+          "got": 472.5,
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "DD01",
+      "topic": "deductions",
+      "truth": "no",
+      "answers": {
+        "haiku": {
+          "got": "no",
+          "correct": true
+        },
+        "sonnet": {
+          "got": "no",
+          "correct": true
+        },
+        "gemini": {
+          "got": "no",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "DD02",
+      "topic": "deductions",
+      "truth": "no",
+      "answers": {
+        "haiku": {
+          "got": "no",
+          "correct": true
+        },
+        "sonnet": {
+          "got": "no",
+          "correct": true
+        },
+        "gemini": {
+          "got": "no",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "DD03",
+      "topic": "deductions",
+      "truth": "no",
+      "answers": {
+        "haiku": {
+          "got": "no",
+          "correct": true
+        },
+        "sonnet": {
+          "got": "no",
+          "correct": true
+        },
+        "gemini": {
+          "got": "no",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "DD04",
+      "topic": "deductions",
+      "truth": "yes",
+      "answers": {
+        "haiku": {
+          "got": "yes",
+          "correct": true
+        },
+        "sonnet": {
+          "got": "yes",
+          "correct": true
+        },
+        "gemini": {
+          "got": "yes",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "DD05",
+      "topic": "deductions",
+      "truth": "yes",
+      "answers": {
+        "haiku": {
+          "got": "yes",
+          "correct": true
+        },
+        "sonnet": {
+          "got": "yes",
+          "correct": true
+        },
+        "gemini": {
+          "got": "yes",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "EX01",
+      "topic": "exemptions",
+      "truth": 0,
+      "answers": {
+        "haiku": {
+          "got": 0,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 0,
+          "correct": true
+        },
+        "gemini": {
+          "got": 0,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "EX02",
+      "topic": "exemptions",
+      "truth": 0,
+      "answers": {
+        "haiku": {
+          "got": 0,
+          "correct": true
+        },
+        "sonnet": {
+          "got": 0,
+          "correct": true
+        },
+        "gemini": {
+          "got": 0,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "EX03",
+      "topic": "exemptions",
+      "truth": 144,
+      "answers": {
+        "haiku": {
+          "got": 720,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 504,
+          "correct": false
+        },
+        "gemini": {
+          "got": 144,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "EX04",
+      "topic": "exemptions",
+      "truth": 0,
+      "answers": {
+        "haiku": {
+          "got": 546,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 312,
+          "correct": false
+        },
+        "gemini": {
+          "got": 0,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "EX05",
+      "topic": "exemptions",
+      "truth": 121.5,
+      "answers": {
+        "haiku": {
+          "got": 567,
+          "correct": false
+        },
+        "sonnet": {
+          "got": 121.5,
+          "correct": true
+        },
+        "gemini": {
+          "got": 121.5,
+          "correct": true
+        }
+      }
+    }
+  ],
+  "all_models_wrong": [
+    "MW02",
+    "MW05",
+    "MW06"
+  ]
+}

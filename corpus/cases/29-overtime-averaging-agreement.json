@@ -1,0 +1,104 @@
+{
+  "id": "29-overtime-averaging-agreement",
+  "layout": "dense-grid",
+  "description": "Written averaging agreement; weeks 48/40 paid straight.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": true,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-09-21",
+      "end": "2026-10-04",
+      "payDate": "2026-10-09",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 23
+    },
+    "hours": {
+      "regular": 88,
+      "overtime": 0,
+      "weekly": [
+        48,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 2024,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 80.96
+    },
+    "gross": 2104.96,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 117.24
+      },
+      {
+        "label": "EI",
+        "amount": 34.31
+      },
+      {
+        "label": "Income Tax",
+        "amount": 232
+      }
+    ],
+    "net": 1721.41,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "refused"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "overtimeAveraging true -> overtime refused (cannot be judged from the stub). Min wage 2024/88 = 23 ok. Vacation 4% x 2024 = 80.96 ok."
+}

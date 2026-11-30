@@ -1,0 +1,90 @@
+{
+  "id": "24-homeworker-short",
+  "layout": "scanned",
+  "description": "Homeworker paid $18.50/h; homeworker rate is $19.70. Vacation status unknown.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": true,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 1
+    },
+    "payPeriod": {
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "payDate": "2026-11-20",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 18.5
+    },
+    "hours": {
+      "regular": 40,
+      "overtime": 0,
+      "weekly": [
+        20,
+        20
+      ]
+    },
+    "earnings": {
+      "regular": 740,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 0
+    },
+    "gross": 740,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 36.02
+      },
+      {
+        "label": "EI",
+        "amount": 12.06
+      },
+      {
+        "label": "Income Tax",
+        "amount": 40
+      }
+    ],
+    "net": 651.92,
+    "vacationPaidEachCheque": null,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "short",
+        "difference": 48
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "needs_info"
+      }
+    },
+    "totalDifference": 48
+  },
+  "working": "Homeworker rate from 2026-10-01 = $19.70. Required 40 x 19.70 = 788.00. Shown 740.00. Short 48.00 (general 17.95 would pass 18.50). vacationPaidEachCheque null -> needs_info. Weeks 20,20 -> no OT."
+}

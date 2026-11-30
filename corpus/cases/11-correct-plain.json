@@ -1,0 +1,104 @@
+{
+  "id": "11-correct-plain",
+  "layout": "dense-grid",
+  "description": "Plain compliant biweekly stub.",
+  "input": {
+    "province": "ON",
+    "isEmployee": true,
+    "employer": {
+      "federallyRegulated": false,
+      "unionized": false
+    },
+    "role": {
+      "exemptions": [],
+      "student": false,
+      "homeworker": false,
+      "overtimeAveraging": false,
+      "overtimeTimeOffInLieu": false,
+      "overtimeIndustry": null
+    },
+    "employment": {
+      "yearsOfService": 2
+    },
+    "payPeriod": {
+      "start": "2026-09-21",
+      "end": "2026-10-04",
+      "payDate": "2026-10-09",
+      "frequency": "biweekly"
+    },
+    "rates": {
+      "regularHourly": 19
+    },
+    "hours": {
+      "regular": 80,
+      "overtime": 0,
+      "weekly": [
+        40,
+        40
+      ]
+    },
+    "earnings": {
+      "regular": 1520,
+      "overtime": 0,
+      "publicHoliday": 0,
+      "publicHolidayPremium": 0,
+      "vacation": 60.8
+    },
+    "gross": 1580.8,
+    "deductions": [
+      {
+        "label": "CPP",
+        "amount": 86.05
+      },
+      {
+        "label": "EI",
+        "amount": 25.77
+      },
+      {
+        "label": "Income Tax",
+        "amount": 174
+      }
+    ],
+    "net": 1294.98,
+    "vacationPaidEachCheque": true,
+    "statementHas": {
+      "pay_period": true,
+      "wage_rate": true,
+      "gross": true,
+      "deductions_itemized": true,
+      "net": true,
+      "vacation_pay": true
+    }
+  },
+  "expected": {
+    "refused": false,
+    "findings": {
+      "minimum_wage": {
+        "status": "ok"
+      },
+      "overtime": {
+        "status": "ok"
+      },
+      "vacation_pay": {
+        "status": "ok"
+      },
+      "deduction_0": {
+        "status": "ok"
+      },
+      "deduction_1": {
+        "status": "ok"
+      },
+      "deduction_2": {
+        "status": "ok"
+      },
+      "payroll_cpp": {
+        "status": "ok"
+      },
+      "payroll_ei": {
+        "status": "ok"
+      }
+    },
+    "totalDifference": 0
+  },
+  "working": "1520/80 = 19.00 >= 17.60. No week > 44. Vacation 4% x 1520 = 60.80. Gross 1580.80. CPP (1580.80-134.62)x5.95%=86.05; EI 1580.80x1.63%=25.77. All ok."
+}

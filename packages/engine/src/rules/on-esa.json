@@ -1,0 +1,666 @@
+{
+  "pack": "ontario-esa",
+  "version": "2026.11.16.1",
+  "verified_on": "2026-11-15",
+  "review_by": "2027-02-15",
+  "verified_against": "e-Laws currency date November 11, 2026: Employment Standards Act, 2000 (S.O. 2000, c. 41) consolidated from 2026-01-01; O. Reg. 285/01 consolidated from 2025-07-01; ontario.ca guide pages; canada.ca CPP and EI tables.",
+  "known_changes": [
+    {
+      "date": "2027-10-01",
+      "what": "Ontario's yearly minimum wage change",
+      "rules": [
+        "minimum_wage"
+      ]
+    },
+    {
+      "date": "2028-01-01",
+      "what": "New CPP and EI rates for 2028",
+      "rules": [
+        "payroll"
+      ]
+    }
+  ],
+  "rules": {
+    "minimum_wage": {
+      "status": "VERIFIED",
+      "section": "ESA s.23 and s.23.1",
+      "source_url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+      "quote": "Effective October 1, 2026, minimum wage rates in Ontario have increased. General minimum wage $17.95 per hour. Student minimum wage $16.90 per hour. Homeworkers minimum wage $19.70 per hour.",
+      "verified_on": "2026-11-15",
+      "values": [
+        {
+          "from": "2025-10-01",
+          "general": 17.6,
+          "student": 16.6,
+          "homeworker": 19.35
+        },
+        {
+          "from": "2026-10-01",
+          "general": 17.95,
+          "student": 16.9,
+          "homeworker": 19.7
+        }
+      ]
+    },
+    "overtime": {
+      "status": "VERIFIED",
+      "section": "ESA s.22(1)",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "quote": "overtime pay of at least one and one-half times his or her regular rate for each hour of work in excess of 44 hours in each work week or, if another threshold is prescribed, that prescribed threshold.",
+      "verified_on": "2026-11-15",
+      "threshold_hours": 44,
+      "multiplier": 1.5,
+      "time_off_in_lieu_section": "ESA s.22(7)",
+      "averaging_section": "ESA s.22(2)",
+      "mixed_duties_section": "ESA s.22(9)",
+      "special_thresholds": [
+        {
+          "id": "road_building",
+          "label": "Road building (streets, highways, parking lots)",
+          "threshold": 55,
+          "section": "O. Reg. 285/01 s.13(1)"
+        },
+        {
+          "id": "road_structures",
+          "label": "Building bridges, tunnels or retaining walls for roads",
+          "threshold": 50,
+          "section": "O. Reg. 285/01 s.13(2)"
+        },
+        {
+          "id": "seasonal_hospitality",
+          "label": "Hotel, motel, resort, restaurant or tavern work for 24 weeks or less a year with room and board",
+          "threshold": 50,
+          "section": "O. Reg. 285/01 s.14"
+        },
+        {
+          "id": "seasonal_processing",
+          "label": "Seasonal fresh fruit and vegetable processing",
+          "threshold": 50,
+          "section": "O. Reg. 285/01 s.15"
+        },
+        {
+          "id": "sewer_watermain",
+          "label": "Sewer and watermain work",
+          "threshold": 50,
+          "section": "O. Reg. 285/01 s.16"
+        },
+        {
+          "id": "local_cartage",
+          "label": "Local cartage driver or helper",
+          "threshold": 50,
+          "section": "O. Reg. 285/01 s.17"
+        },
+        {
+          "id": "highway_transport",
+          "label": "Highway transport truck driver (a truck that needs an operating licence)",
+          "threshold": 60,
+          "section": "O. Reg. 285/01 s.18(2)"
+        }
+      ],
+      "mixed_duties_text": "If half or less of your time is that kind of work, overtime still applies to all of your work (ESA s.22(9)).",
+      "work_week_note": "A work week is the recurring 7 days your employer set for scheduling, or Sunday to Saturday if none was set (ESA s.1(1)).",
+      "max_week_hours": 168
+    },
+    "overtime_exemptions": {
+      "status": "VERIFIED",
+      "section": "O. Reg. 285/01 s.8 and s.2(1)",
+      "source_url": "https://www.ontario.ca/laws/regulation/010285",
+      "quote": "a person whose work is supervisory or managerial in character and who may perform non-supervisory or non-managerial tasks on an irregular or exceptional basis",
+      "verified_on": "2026-11-15",
+      "roles": [
+        {
+          "id": "manager_supervisor",
+          "label": "Managers and supervisors whose work is supervisory or managerial",
+          "section": "O. Reg. 285/01 s.8(b)"
+        },
+        {
+          "id": "it_professional",
+          "label": "Information technology professionals",
+          "section": "O. Reg. 285/01 s.8(l)"
+        },
+        {
+          "id": "firefighter",
+          "label": "Firefighters",
+          "section": "O. Reg. 285/01 s.8(a)"
+        },
+        {
+          "id": "taxi_driver",
+          "label": "Taxi drivers",
+          "section": "O. Reg. 285/01 s.8(j)"
+        },
+        {
+          "id": "ambulance",
+          "label": "Ambulance drivers, helpers and first-aid attendants",
+          "section": "O. Reg. 285/01 s.8(k)"
+        },
+        {
+          "id": "landscape_pool",
+          "label": "Landscape gardeners and swimming pool installers or maintainers",
+          "section": "O. Reg. 285/01 s.8(d)"
+        },
+        {
+          "id": "resident_superintendent",
+          "label": "Resident superintendents, janitors and caretakers",
+          "section": "O. Reg. 285/01 s.8(i)"
+        },
+        {
+          "id": "student_camp_recreation",
+          "label": "Students working at children's camps, instructing or supervising children, or in charity recreation programs",
+          "section": "O. Reg. 285/01 s.8(f)-(h)"
+        },
+        {
+          "id": "regulated_professional",
+          "label": "Regulated professionals (for example lawyers, engineers, accountants, architects, registered health practitioners, teachers) and outside commission salespeople",
+          "section": "O. Reg. 285/01 s.2(1)"
+        },
+        {
+          "id": "other_special_rules",
+          "label": "Other jobs with special rules: farm work, Crown (Ontario government) employees, hunting, fishing or wilderness guides, mushroom, flower, sod, tree, shrub, horse-boarding or fur farm work, commercial fishing, real estate sales, students in school work placements, construction employees paid 7.7% or 9.7% vacation and holiday pay",
+          "section": "O. Reg. 285/01 ss.2, 2.1, 8, 9(2); ESA s.3(5)"
+        }
+      ],
+      "parts_exempt_for_professionals": [
+        "minimum_wage",
+        "overtime",
+        "public_holiday_pay",
+        "vacation_pay"
+      ],
+      "refuse_all_pay_checks": [
+        "regulated_professional",
+        "other_special_rules"
+      ]
+    },
+    "public_holiday_pay": {
+      "status": "VERIFIED",
+      "section": "ESA s.24(1)",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "quote": "the total amount of regular wages earned and vacation pay payable to the employee in the four work weeks before the work week in which the public holiday occurred, divided by 20",
+      "verified_on": "2026-11-15",
+      "divisor": 20,
+      "lookback_weeks": 4,
+      "premium_multiplier": 1.5,
+      "premium_section": "ESA s.24(2)",
+      "exception_section": "ESA s.26(2)",
+      "worked_section": "ESA s.27(2)",
+      "non_working_day_section": "ESA s.29",
+      "substitute_day_months": 3,
+      "exempt_roles": [
+        "firefighter",
+        "landscape_pool",
+        "resident_superintendent",
+        "taxi_driver",
+        "student_camp_recreation",
+        "regulated_professional"
+      ],
+      "non_working_day_text": "It fell on a day you would not normally work. The ESA gives a substitute paid day off within 3 months (12 with your agreement), or public holiday pay instead if you agree (ESA s.29).",
+      "reprisal_section": "ESA s.74(1)",
+      "exempt_industries": [
+        "seasonal_hospitality"
+      ],
+      "mixed_duties_text": "If that kind of work is half or less of your time in that work week, the public holiday rules still apply (ESA s.25(2)).",
+      "worked_options_text": "When you work a public holiday, the ESA gives either your regular wages plus a substitute paid day off (s.27(2)(a)), or, if you and the employer agree, public holiday pay plus premium pay for the hours worked (s.27(2)(b)). In hospitals, hotels, restaurants, continuous operations and similar workplaces the employer chooses between the two (s.28)."
+    },
+    "vacation_pay": {
+      "status": "VERIFIED",
+      "section": "ESA s.35.2",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "quote": "4 per cent of the wages, excluding vacation pay, that the employee earned during the period for which the vacation is given, if the employee's period of employment is less than five years; or 6 per cent if five years or more.",
+      "verified_on": "2026-11-15",
+      "rates": [
+        {
+          "min_years": 0,
+          "rate": 0.04
+        },
+        {
+          "min_years": 5,
+          "rate": 0.06
+        }
+      ],
+      "each_cheque_section": "ESA s.36(3)",
+      "wages_excludes": "tips or other gratuities, discretionary gifts or bonuses not tied to hours, production or efficiency, expenses and travelling allowances (ESA s.1(1))"
+    },
+    "wage_statement": {
+      "status": "VERIFIED",
+      "section": "ESA s.12(1)",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "quote": "the pay period for which the wages are being paid; the wage rate, if there is one; the gross amount of wages; the amount and purpose of each deduction from wages; the net amount of wages being paid to the employee",
+      "verified_on": "2026-11-15",
+      "required": [
+        {
+          "id": "pay_period",
+          "label": "The pay period",
+          "section": "ESA s.12(1)(a)"
+        },
+        {
+          "id": "wage_rate",
+          "label": "The wage rate, if there is one",
+          "section": "ESA s.12(1)(b)",
+          "when": "hourly"
+        },
+        {
+          "id": "gross",
+          "label": "The gross wages and, unless given another way, how they were worked out",
+          "section": "ESA s.12(1)(c)"
+        },
+        {
+          "id": "deductions_itemized",
+          "label": "The amount and purpose of each deduction",
+          "section": "ESA s.12(1)(e)",
+          "when": "deductions"
+        },
+        {
+          "id": "room_board",
+          "label": "Any room or board amount counted as wages",
+          "section": "ESA s.12(1)(f)",
+          "when": "room_board"
+        },
+        {
+          "id": "net",
+          "label": "The net wages paid",
+          "section": "ESA s.12(1)(g)"
+        },
+        {
+          "id": "vacation_pay",
+          "label": "Vacation pay shown separately, when it is paid with each pay by agreement",
+          "section": "ESA s.36(3)",
+          "when": "vacation_paid"
+        }
+      ],
+      "not_required": "Hours worked are not a required wage statement item (the former s.12(1)(d) is repealed); employers must keep hours as records under ESA s.15."
+    },
+    "deductions": {
+      "status": "VERIFIED",
+      "section": "ESA s.13",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "quote": "An employer shall not withhold wages payable to an employee, make a deduction from an employee's wages or cause the employee to return his or her wages to the employer unless authorized to do so under this section.",
+      "verified_on": "2026-11-15",
+      "prohibited": [
+        {
+          "keywords": [
+            "faulty",
+            "defect",
+            "redo",
+            "rework",
+            "error charge"
+          ],
+          "label": "Faulty work",
+          "section": "ESA s.13(5)(b)(i)",
+          "conditional": false
+        },
+        {
+          "keywords": [
+            "shortage",
+            "short till",
+            "till short",
+            "cash short",
+            "drawer short",
+            "float short"
+          ],
+          "label": "A cash shortage",
+          "section": "ESA s.13(5)(b)(ii)",
+          "conditional": true
+        },
+        {
+          "keywords": [
+            "lost",
+            "stolen",
+            "theft"
+          ],
+          "label": "Lost or stolen property",
+          "section": "ESA s.13(5)(b)(ii)",
+          "conditional": true
+        },
+        {
+          "keywords": [
+            "dine and dash",
+            "dine dash",
+            "walkout",
+            "walk out",
+            "walked out",
+            "unpaid bill",
+            "drive off",
+            "gas drive"
+          ],
+          "label": "A customer leaving without paying",
+          "section": "ESA s.13(6)",
+          "conditional": false
+        }
+      ],
+      "needs_written_authorization": [
+        {
+          "keywords": [
+            "uniform"
+          ],
+          "label": "Uniforms"
+        },
+        {
+          "keywords": [
+            "equipment",
+            "tool",
+            "phone"
+          ],
+          "label": "Equipment or tools"
+        },
+        {
+          "keywords": [
+            "advance",
+            "loan"
+          ],
+          "label": "Pay advances or loans"
+        },
+        {
+          "keywords": [
+            "parking"
+          ],
+          "label": "Parking"
+        },
+        {
+          "keywords": [
+            "damage",
+            "damaged",
+            "breakage",
+            "broken"
+          ],
+          "label": "Damaged or broken property"
+        }
+      ],
+      "statutory": [
+        "cpp",
+        "cpp2",
+        "cpp 2",
+        "qpp",
+        "qpp2",
+        "ei",
+        "ei premium",
+        "cpp contribution",
+        "income tax",
+        "federal tax",
+        "provincial tax",
+        "federal income tax",
+        "provincial income tax",
+        "fed tax",
+        "prov tax",
+        "fit",
+        "pit",
+        "union dues",
+        "garnishment",
+        "garnish",
+        "court order",
+        "wage garnishment"
+      ],
+      "tips": {
+        "keywords": [
+          "tip",
+          "tips",
+          "gratuit",
+          "tip out",
+          "tipout"
+        ],
+        "section": "ESA s.14.2 to s.14.4",
+        "quote": "An employer shall not withhold tips or other gratuities from an employee, make a deduction from an employee's tips or other gratuities or cause the employee to return or give his or her tips or other gratuities to the employer unless authorized to do so under this Part."
+      },
+      "statutory_match": "whole_label"
+    },
+    "coverage": {
+      "status": "VERIFIED",
+      "section": "ESA s.3(2)",
+      "source_url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0",
+      "quote": "This Act does not apply with respect to an employee and his or her employer if their employment relationship is within the legislative jurisdiction of the Parliament of Canada.",
+      "verified_on": "2026-11-15",
+      "federal_examples": [
+        "airlines",
+        "banks",
+        "the federal civil service",
+        "post offices",
+        "radio and television stations",
+        "inter-provincial railways"
+      ],
+      "contractor_url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/employee-status",
+      "reprisal_quote": "No employer or person acting on behalf of an employer shall intimidate, dismiss or otherwise penalize an employee or threaten to do so",
+      "reprisal_section": "ESA s.74(1)"
+    },
+    "payroll": {
+      "status": "VERIFIED",
+      "section": "Canada Pension Plan and Employment Insurance Act (federal)",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "quote": "Contribution rate for employee/employer 5.95% 4.00% ... 2026 $68,900 1.63 $1,123.07",
+      "verified_on": "2026-11-15",
+      "cpp_source_url": "https://www.canada.ca/en/employment-social-development/programs/pensions/pension/statistics/2026-quarterly-october-december.html",
+      "years": {
+        "2026": {
+          "cpp_rate": 0.0595,
+          "cpp_basic_exemption": 3500,
+          "ympe": 74600,
+          "cpp_max": 4230.45,
+          "cpp2_rate": 0.04,
+          "yampe": 85000,
+          "cpp2_max": 416,
+          "ei_rate": 0.0163,
+          "ei_max_insurable": 68900,
+          "ei_max": 1123.07
+        },
+        "2027": {
+          "cpp_rate": 0.0575,
+          "cpp_basic_exemption": 3500,
+          "ympe": 76700,
+          "cpp_max": 4209.0,
+          "ei_rate": 0.0164,
+          "ei_max_insurable": 70800,
+          "ei_max": 1161.12,
+          "note": "canada.ca CRA CPP contribution table (2027 row marked New: YMPE $76,700, exemption $3,500, rate 5.75%, max $4,209.00) and EI table (2027: $70,800, 1.64%, $1,161.12), read 2026-11-15. CPP2 for 2027 not yet on that page; not used by the checker."
+        }
+      }
+    },
+    "claims": {
+      "status": "VERIFIED",
+      "section": "ESA s.96(3) and s.111(1)",
+      "source_url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/filing-claim",
+      "quote": "Generally, you must file a claim within two years of the alleged ESA violation.",
+      "verified_on": "2026-11-15",
+      "limitation_years": 2,
+      "union_section": "ESA s.99",
+      "portal_url": "https://www.apps.labour.gov.on.ca/eclaim/"
+    },
+    "eating_period": {
+      "status": "VERIFIED",
+      "section": "ESA s.20(1)",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "verified_on": "2026-11-16",
+      "quote": "An employer shall give an employee an eating period of at least 30 minutes at intervals that will result in the employee working no more than five consecutive hours without an eating period.",
+      "minutes": 30,
+      "max_hours": 5,
+      "split_section": "ESA s.20(2)",
+      "unpaid_section": "ESA s.21"
+    },
+    "daily_rest": {
+      "status": "VERIFIED",
+      "section": "ESA s.18(1)",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "verified_on": "2026-11-16",
+      "quote": "An employer shall give an employee a period of at least 11 consecutive hours free from performing work in each day.",
+      "hours": 11,
+      "exception_section": "ESA s.18(2)",
+      "day_note": "The Act does not say when a day starts, so this check looks at the 24 hours from the start of each shift."
+    },
+    "between_shifts": {
+      "status": "VERIFIED",
+      "section": "ESA s.18(3)",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "verified_on": "2026-11-16",
+      "quote": "An employer shall give an employee a period of at least eight hours free from the performance of work between shifts unless the total time worked on successive shifts does not exceed 13 hours or unless the employer and the employee agree otherwise.",
+      "hours": 8,
+      "combined_limit_hours": 13
+    },
+    "weekly_rest": {
+      "status": "VERIFIED",
+      "section": "ESA s.18(4)",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "verified_on": "2026-11-16",
+      "quote": "at least 24 consecutive hours in every work week; or (b) at least 48 consecutive hours in every period of two consecutive work weeks.",
+      "week_hours": 24,
+      "two_week_hours": 48
+    },
+    "three_hour": {
+      "status": "VERIFIED",
+      "section": "ESA s.21.2(1)",
+      "source_url": "https://www.ontario.ca/laws/statute/00e41",
+      "verified_on": "2026-11-16",
+      "quote": "If an employee who regularly works more than three hours a day is required to present himself or herself for work but works less than three hours, despite being available to work longer, the employer shall pay the employee wages for three hours",
+      "hours": 3,
+      "exception_section": "ESA s.21.2(2)"
+    },
+    "hours_exemptions": {
+      "status": "VERIFIED",
+      "section": "O. Reg. 285/01 ss.2, 4 and 8",
+      "source_url": "https://www.ontario.ca/laws/regulation/010285",
+      "verified_on": "2026-11-16",
+      "quote": "Sections 17, 18 and 19 of the Act do not apply to,",
+      "roles": [
+        {
+          "id": "manager_supervisor",
+          "label": "Managers and supervisors whose work is supervisory or managerial",
+          "section": "O. Reg. 285/01 s.4(1)(b) and s.8(b)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest",
+            "overtime"
+          ]
+        },
+        {
+          "id": "it_professional",
+          "label": "Information technology professionals",
+          "section": "O. Reg. 285/01 s.4(3)(b) and s.8(l)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest",
+            "eating_period",
+            "overtime"
+          ]
+        },
+        {
+          "id": "construction",
+          "label": "Construction employees",
+          "section": "O. Reg. 285/01 s.4(1)(d)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest"
+          ]
+        },
+        {
+          "id": "firefighter",
+          "label": "Firefighters",
+          "section": "O. Reg. 285/01 s.4(1)(a) and s.8(a)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest",
+            "overtime"
+          ]
+        },
+        {
+          "id": "guide",
+          "label": "Hunting, fishing or wilderness guides",
+          "section": "O. Reg. 285/01 s.4(1)(c) and s.8(c)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest",
+            "overtime"
+          ]
+        },
+        {
+          "id": "resident_superintendent",
+          "label": "Superintendents, janitors or caretakers who live in the residential building",
+          "section": "O. Reg. 285/01 s.4(1)(e) and s.8(i)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest",
+            "overtime"
+          ]
+        },
+        {
+          "id": "funeral",
+          "label": "Embalmers and funeral directors",
+          "section": "O. Reg. 285/01 s.4(1)(f)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest"
+          ]
+        },
+        {
+          "id": "film_tv",
+          "label": "Film and TV production",
+          "section": "O. Reg. 285/01 s.4(3)(c)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest",
+            "eating_period"
+          ]
+        },
+        {
+          "id": "horticulture",
+          "label": "Growing mushrooms, flowers, sod, trees or shrubs, horse breeding and boarding on a farm, or fur farming",
+          "section": "O. Reg. 285/01 s.4(3)(a) and s.8(e)",
+          "off": [
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest",
+            "eating_period",
+            "overtime"
+          ]
+        },
+        {
+          "id": "landscape_pool",
+          "label": "Landscape gardeners and swimming pool installers or maintainers",
+          "section": "O. Reg. 285/01 s.8(d)",
+          "off": [
+            "overtime"
+          ]
+        },
+        {
+          "id": "taxi_driver",
+          "label": "Taxi drivers",
+          "section": "O. Reg. 285/01 s.8(j)",
+          "off": [
+            "overtime"
+          ]
+        },
+        {
+          "id": "ambulance",
+          "label": "Ambulance drivers, helpers and first-aid attendants",
+          "section": "O. Reg. 285/01 s.8(k)",
+          "off": [
+            "overtime"
+          ]
+        },
+        {
+          "id": "student_children",
+          "label": "Students instructing or supervising children, at a children's camp, or in a charity's recreation program",
+          "section": "O. Reg. 285/01 s.8(f) to (h)",
+          "off": [
+            "overtime"
+          ]
+        },
+        {
+          "id": "own_rules",
+          "label": "Regulated professionals (law, engineering, accounting, health, teaching), real estate or travelling commission sales, farm work, commercial fishing, homemakers, residential care workers, Ontario Crown employees",
+          "section": "O. Reg. 285/01 ss.2, 11(3) and 23; ESA s.3(5)",
+          "off": [
+            "eating_period",
+            "daily_rest",
+            "between_shifts",
+            "weekly_rest",
+            "three_hour",
+            "overtime"
+          ]
+        }
+      ]
+    }
+  }
+}
